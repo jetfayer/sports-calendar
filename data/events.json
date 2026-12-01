@@ -1,335 +1,11 @@
 {
-  "updated_at": "2026-11-30T08:36:25.408430Z",
+  "updated_at": "2026-12-01T02:23:04.547522Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2616420",
-      "name": "New Soger vs Sanga Balende",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-11-30T13:00:00Z",
-      "home": "New Soger",
-      "away": "Sanga Balende",
-      "venue": "Stade Frédéric-Kibassa-Maliba",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2519655",
-      "name": "Finland Basketball vs Estonia Basketball",
-      "sport": "Basketball",
-      "league": "FIBA Basketball World Cup",
-      "league_id": "4549",
-      "season": "2027",
-      "timestamp": "2026-11-30T16:30:00Z",
-      "home": "Finland Basketball",
-      "away": "Estonia Basketball",
-      "venue": "",
-      "country": "Finland",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "National",
-      "competition_group": "National teams",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 13,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "FIBA Basketball World Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FIBA Basketball World Cup"
-    },
-    {
-      "id": "2519658",
-      "name": "Hungary Basketball vs Slovenia Basketball",
-      "sport": "Basketball",
-      "league": "FIBA Basketball World Cup",
-      "league_id": "4549",
-      "season": "2027",
-      "timestamp": "2026-11-30T17:00:00Z",
-      "home": "Hungary Basketball",
-      "away": "Slovenia Basketball",
-      "venue": "",
-      "country": "Hungary",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "National",
-      "competition_group": "National teams",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 13,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "FIBA Basketball World Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FIBA Basketball World Cup"
-    },
-    {
-      "id": "2519659",
-      "name": "Israel Basketball vs Latvia Basketball",
-      "sport": "Basketball",
-      "league": "FIBA Basketball World Cup",
-      "league_id": "4549",
-      "season": "2027",
-      "timestamp": "2026-11-30T17:30:00Z",
-      "home": "Israel Basketball",
-      "away": "Latvia Basketball",
-      "venue": "Shlomo Group Arena",
-      "country": "Israel",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "National",
-      "competition_group": "National teams",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Group",
-      "importance": 13,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "FIBA Basketball World Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FIBA Basketball World Cup"
-    },
-    {
-      "id": "2482266",
-      "name": "Lecce vs Atalanta",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2026-11-30T17:30:00Z",
-      "home": "Lecce",
-      "away": "Atalanta",
-      "venue": "Stadio Via del mare",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Atalanta · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2519657",
-      "name": "Germany Basketball vs Poland Basketball",
-      "sport": "Basketball",
-      "league": "FIBA Basketball World Cup",
-      "league_id": "4549",
-      "season": "2027",
-      "timestamp": "2026-11-30T18:30:00Z",
-      "home": "Germany Basketball",
-      "away": "Poland Basketball",
-      "venue": "",
-      "country": "Germany",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "National",
-      "competition_group": "National teams",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 13,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "FIBA Basketball World Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FIBA Basketball World Cup"
-    },
-    {
-      "id": "2519654",
-      "name": "Croatia Basketball vs Netherlands Basketball",
-      "sport": "Basketball",
-      "league": "FIBA Basketball World Cup",
-      "league_id": "4549",
-      "season": "2027",
-      "timestamp": "2026-11-30T19:00:00Z",
-      "home": "Croatia Basketball",
-      "away": "Netherlands Basketball",
-      "venue": "",
-      "country": "Croatia",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "National",
-      "competition_group": "National teams",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 13,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "FIBA Basketball World Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FIBA Basketball World Cup"
-    },
-    {
-      "id": "2519656",
-      "name": "France Basketball vs Sweden Basketball",
-      "sport": "Basketball",
-      "league": "FIBA Basketball World Cup",
-      "league_id": "4549",
-      "season": "2027",
-      "timestamp": "2026-11-30T19:30:00Z",
-      "home": "France Basketball",
-      "away": "Sweden Basketball",
-      "venue": "",
-      "country": "France",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "National",
-      "competition_group": "National teams",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 13,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "FIBA Basketball World Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FIBA Basketball World Cup"
-    },
-    {
-      "id": "2482259",
-      "name": "Cagliari vs AC Milan",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2026-11-30T19:45:00Z",
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "venue": "Unipol Domus",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "AC Milan · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2506303",
-      "name": "Espanyol vs Getafe",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2026-11-30T20:00:00Z",
-      "home": "Espanyol",
-      "away": "Getafe",
-      "venue": "RCDE Stadium",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Spanish La Liga"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "La Liga"
-    },
     {
       "id": "2526106",
       "name": "Chile Basketball vs Dominican Republic Basketball",
@@ -374,7 +50,7 @@
       "away": "Mexico Basketball",
       "venue": "",
       "country": "Brazil",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "National",
       "competition_group": "National teams",
@@ -406,7 +82,7 @@
       "away": "Denver Nuggets",
       "venue": "Little Caesars Arena",
       "country": "United States",
-      "status": "NS",
+      "status": "Q4",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -440,7 +116,7 @@
       "away": "Washington Wizards",
       "venue": "Spectrum Center",
       "country": "United States",
-      "status": "NS",
+      "status": "Q4",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -472,7 +148,7 @@
       "away": "Los Angeles Lakers",
       "venue": "Toyota Center",
       "country": "United States",
-      "status": "NS",
+      "status": "Q3",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -506,7 +182,7 @@
       "away": "Oklahoma City Thunder",
       "venue": "Barclays Center",
       "country": "United States",
-      "status": "NS",
+      "status": "Q3",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -540,7 +216,7 @@
       "away": "Boston Celtics",
       "venue": "American Airlines Center",
       "country": "United States",
-      "status": "NS",
+      "status": "HT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -578,7 +254,7 @@
       "away": "San Antonio Spurs",
       "venue": "Fiserv Forum",
       "country": "United States",
-      "status": "NS",
+      "status": "HT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -665,38 +341,6 @@
       "source": "NBA"
     },
     {
-      "id": "2616421",
-      "name": "Dauphins Noirs vs Céleste",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-01T13:00:00Z",
-      "home": "Dauphins Noirs",
-      "away": "Céleste",
-      "venue": "Stade de l'Unité",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
       "id": "2616423",
       "name": "Manika vs Simba Kolwezi",
       "sport": "Soccer",
@@ -729,13 +373,45 @@
       "source": "DR Congo Ligue 1"
     },
     {
+      "id": "2616421",
+      "name": "Dauphins Noirs vs Céleste",
+      "sport": "Soccer",
+      "league": "DR Congo Ligue 1",
+      "league_id": "4955",
+      "season": "2026-2027",
+      "timestamp": "2026-12-01T14:00:00Z",
+      "home": "Dauphins Noirs",
+      "away": "Céleste",
+      "venue": "Stade de l'Unité",
+      "country": "DR Congo",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "DRC",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "DR Congo Ligue 1"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": true,
+      "has_top_participant": false,
+      "source": "DR Congo Ligue 1"
+    },
+    {
       "id": "2618742",
       "name": "Étoile du Congo vs AC Rangers",
       "sport": "Soccer",
       "league": "DR Congo Ligue 1",
       "league_id": "4955",
       "season": "2026-2027",
-      "timestamp": "2026-12-01T13:00:00Z",
+      "timestamp": "2026-12-01T14:00:00Z",
       "home": "Étoile du Congo",
       "away": "AC Rangers",
       "venue": "Stade Alphonse Massamba-Débat",
@@ -936,7 +612,7 @@
       "away": "AC Douane",
       "venue": "Stade 5 Juillet 1962",
       "country": "Algeria",
-      "status": "PST",
+      "status": "NS",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "Continental",
@@ -3878,6 +3554,38 @@
       "source": "EuroLeague Basketball"
     },
     {
+      "id": "2627999",
+      "name": "Wimborne Town vs Bradford City",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-04T19:30:00Z",
+      "home": "Wimborne Town",
+      "away": "Bradford City",
+      "venue": "New Cuthbury",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
+    },
+    {
       "id": "2482273",
       "name": "Bologna vs Roma",
       "sport": "Soccer",
@@ -3946,6 +3654,38 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Ligue 1"
+    },
+    {
+      "id": "2627988",
+      "name": "Wycombe Wanderers vs Milton Keynes Dons",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-04T19:45:00Z",
+      "home": "Wycombe Wanderers",
+      "away": "Milton Keynes Dons",
+      "venue": "Adams Park",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
     },
     {
       "id": "2506314",
@@ -4633,70 +4373,6 @@
       "source": "English Premier League"
     },
     {
-      "id": "2627997",
-      "name": "AFC Fylde vs Luton Town",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "AFC Fylde",
-      "away": "Luton Town",
-      "venue": "Mill Farm Sports Village",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2627993",
-      "name": "Barrow vs Kidderminster Harriers",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Barrow",
-      "away": "Kidderminster Harriers",
-      "venue": "SO Legal Stadium",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
       "id": "2627985",
       "name": "Chesterfield vs Cheltenham Town",
       "sport": "Soccer",
@@ -4761,70 +4437,6 @@
       "source": "FA Cup"
     },
     {
-      "id": "2627990",
-      "name": "Crewe Alexandra vs Plymouth Argyle",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Crewe Alexandra",
-      "away": "Plymouth Argyle",
-      "venue": "Mornflake Stadium",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2627996",
-      "name": "Dover Athletic vs Leicester City",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Dover Athletic",
-      "away": "Leicester City",
-      "venue": "Crabble Athletic Ground",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
       "id": "2627991",
       "name": "Exeter City vs Stevenage",
       "sport": "Soccer",
@@ -4867,70 +4479,6 @@
       "home": "Grimsby Town",
       "away": "Oldham Athletic",
       "venue": "Blundell Park",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2627994",
-      "name": "Guiseley vs Notts County",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Guiseley",
-      "away": "Notts County",
-      "venue": "Nethermoor Park",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2628000",
-      "name": "Plymouth Parkway vs Barnet",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Plymouth Parkway",
-      "away": "Barnet",
-      "venue": "Bolitho Park",
       "country": "England",
       "status": "NS",
       "postponed": "no",
@@ -5081,38 +4629,6 @@
       "source": "FA Cup"
     },
     {
-      "id": "2627998",
-      "name": "Salisbury vs Blackpool",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Salisbury",
-      "away": "Blackpool",
-      "venue": "The Raymond McEnhill Stadium",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
       "id": "2627987",
       "name": "Shrewsbury Town vs Burton Albion",
       "sport": "Soccer",
@@ -5155,70 +4671,6 @@
       "home": "Wigan Athletic",
       "away": "Barnsley",
       "venue": "The Brick Community Stadium",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2627999",
-      "name": "Wimborne Town vs Bradford City",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Wimborne Town",
-      "away": "Bradford City",
-      "venue": "New Cuthbury",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2627988",
-      "name": "Wycombe Wanderers vs Milton Keynes Dons",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T15:00:00Z",
-      "home": "Wycombe Wanderers",
-      "away": "Milton Keynes Dons",
-      "venue": "Adams Park",
       "country": "England",
       "status": "NS",
       "postponed": "no",
@@ -5435,6 +4887,38 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Serie A"
+    },
+    {
+      "id": "2627996",
+      "name": "Dover Athletic vs Leicester City",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-05T17:15:00Z",
+      "home": "Dover Athletic",
+      "away": "Leicester City",
+      "venue": "Crabble Athletic Ground",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
     },
     {
       "id": "2506312",
@@ -5840,6 +5324,38 @@
       "source": "English Premier League"
     },
     {
+      "id": "2627993",
+      "name": "Barrow vs Kidderminster Harriers",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-05T20:00:00Z",
+      "home": "Barrow",
+      "away": "Kidderminster Harriers",
+      "venue": "SO Legal Stadium",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
+    },
+    {
       "id": "2482271",
       "name": "Genoa vs Torino",
       "sport": "Soccer",
@@ -5902,6 +5418,38 @@
       "drc_focus": true,
       "has_top_participant": false,
       "source": "DR Congo Ligue 1"
+    },
+    {
+      "id": "2627998",
+      "name": "Salisbury vs Blackpool",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-06T12:15:00Z",
+      "home": "Salisbury",
+      "away": "Blackpool",
+      "venue": "The Raymond McEnhill Stadium",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
     },
     {
       "id": "2408226",
@@ -6237,6 +5785,38 @@
       "source": "Bundesliga"
     },
     {
+      "id": "2627997",
+      "name": "AFC Fylde vs Luton Town",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-06T14:30:00Z",
+      "home": "AFC Fylde",
+      "away": "Luton Town",
+      "venue": "Mill Farm Sports Village",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
+    },
+    {
       "id": "2506311",
       "name": "Athletic Bilbao vs Real Madrid",
       "sport": "Soccer",
@@ -6271,6 +5851,38 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "La Liga"
+    },
+    {
+      "id": "2627990",
+      "name": "Crewe Alexandra vs Plymouth Argyle",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-06T15:15:00Z",
+      "home": "Crewe Alexandra",
+      "away": "Plymouth Argyle",
+      "venue": "Mornflake Stadium",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
     },
     {
       "id": "2624760",
@@ -6569,6 +6181,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "La Liga"
+    },
+    {
+      "id": "2628000",
+      "name": "Plymouth Parkway vs Barnet",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-06T17:30:00Z",
+      "home": "Plymouth Parkway",
+      "away": "Barnet",
+      "venue": "Bolitho Park",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
     },
     {
       "id": "2624761",
@@ -7014,6 +6658,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "Serie A"
+    },
+    {
+      "id": "2627994",
+      "name": "Guiseley vs Notts County",
+      "sport": "Soccer",
+      "league": "FA Cup",
+      "league_id": "4482",
+      "season": "2026-2027",
+      "timestamp": "2026-12-07T19:30:00Z",
+      "home": "Guiseley",
+      "away": "Notts County",
+      "venue": "Nethermoor Park",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "FA Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "FA Cup"
     },
     {
       "id": "2482274",
@@ -12213,7 +11889,7 @@
       "timestamp": "2026-12-13T18:30:00Z",
       "home": "Werder Bremen",
       "away": "Bayer Leverkusen",
-      "venue": "Weserstadion",
+      "venue": "wohninvest WESERSTADION",
       "country": "Germany",
       "status": "NS",
       "postponed": "no",
@@ -21796,40 +21472,6 @@
       "hot_triggers": [],
       "drc_focus": true,
       "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2616466",
-      "name": "TP Mazembe vs Lubumbashi Sport",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-30T13:00:00Z",
-      "home": "TP Mazembe",
-      "away": "Lubumbashi Sport",
-      "venue": "Stade du TP Mazembe",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 25,
-      "importance_level": "interesting",
-      "importance_reasons": [
-        "DR Congo Ligue 1",
-        "DRC club"
-      ],
-      "priority_tags": [
-        "Competition",
-        "DRC"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": true,
       "source": "DR Congo Ligue 1"
     },
     {
@@ -82850,6 +82492,380 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "NBA"
+    },
+    {
+      "id": "2631077",
+      "name": "Georgia vs Faroe Islands",
+      "sport": "Soccer",
+      "league": "UEFA Nations League",
+      "league_id": "4490",
+      "season": "2026-2027",
+      "timestamp": "2027-03-30T16:00:00Z",
+      "home": "Georgia",
+      "away": "Faroe Islands",
+      "venue": "Boris Paichadze Dinamo Arena",
+      "country": "Georgia",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "National",
+      "competition_group": "National teams",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 4,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "UEFA Nations League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "UEFA Nations League"
+    },
+    {
+      "id": "2631080",
+      "name": "Portugal vs Netherlands",
+      "sport": "Soccer",
+      "league": "UEFA Nations League",
+      "league_id": "4490",
+      "season": "2026-2027",
+      "timestamp": "2027-03-30T18:45:00Z",
+      "home": "Portugal",
+      "away": "Netherlands",
+      "venue": "Estádio Nacional do Jamor",
+      "country": "Portugal",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "National",
+      "competition_group": "National teams",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 32,
+      "importance_level": "interesting",
+      "importance_reasons": [
+        "UEFA Nations League",
+        "Portugal · National A+",
+        "Netherlands · National A",
+        "Strong national-team matchup"
+      ],
+      "priority_tags": [
+        "Competition",
+        "National A+",
+        "National A",
+        "Top matchup"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "UEFA Nations League"
+    },
+    {
+      "id": "2631079",
+      "name": "England vs Norway",
+      "sport": "Soccer",
+      "league": "UEFA Nations League",
+      "league_id": "4490",
+      "season": "2026-2027",
+      "timestamp": "2027-03-30T18:45:00Z",
+      "home": "England",
+      "away": "Norway",
+      "venue": "Wembley Stadium",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "National",
+      "competition_group": "National teams",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 25,
+      "importance_level": "interesting",
+      "importance_reasons": [
+        "UEFA Nations League",
+        "England · National A+",
+        "Norway · National B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "National A+",
+        "National B"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "UEFA Nations League"
+    },
+    {
+      "id": "2631078",
+      "name": "Croatia vs Ireland",
+      "sport": "Soccer",
+      "league": "UEFA Nations League",
+      "league_id": "4490",
+      "season": "2026-2027",
+      "timestamp": "2027-03-30T18:45:00Z",
+      "home": "Croatia",
+      "away": "Ireland",
+      "venue": "Stadion Maksimir",
+      "country": "Croatia",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "National",
+      "competition_group": "National teams",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 11,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "UEFA Nations League",
+        "Croatia · National B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "National B"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "UEFA Nations League"
+    },
+    {
+      "id": "2631082",
+      "name": "Romania vs Estonia",
+      "sport": "Soccer",
+      "league": "UEFA Nations League",
+      "league_id": "4490",
+      "season": "2026-2027",
+      "timestamp": "2027-03-30T18:45:00Z",
+      "home": "Romania",
+      "away": "Estonia",
+      "venue": "Arena Națională",
+      "country": "Romania",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "National",
+      "competition_group": "National teams",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 4,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "UEFA Nations League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "UEFA Nations League"
+    },
+    {
+      "id": "2631081",
+      "name": "Wales vs Slovenia",
+      "sport": "Soccer",
+      "league": "UEFA Nations League",
+      "league_id": "4490",
+      "season": "2026-2027",
+      "timestamp": "2027-03-30T18:45:00Z",
+      "home": "Wales",
+      "away": "Slovenia",
+      "venue": "Cardiff City Stadium",
+      "country": "Wales",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "National",
+      "competition_group": "National teams",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 4,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "UEFA Nations League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "UEFA Nations League"
+    },
+    {
+      "id": "2602761",
+      "name": "Charlotte Hornets vs Miami Heat",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-03-30T23:00:00Z",
+      "home": "Charlotte Hornets",
+      "away": "Miami Heat",
+      "venue": "Spectrum Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 13,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Miami Heat · Basketball B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball B"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2602762",
+      "name": "Indiana Pacers vs Boston Celtics",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-03-31T00:00:00Z",
+      "home": "Indiana Pacers",
+      "away": "Boston Celtics",
+      "venue": "Gainbridge Fieldhouse",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 20,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Boston Celtics · Basketball A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball A+"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2602763",
+      "name": "Memphis Grizzlies vs Los Angeles Lakers",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-03-31T00:00:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Los Angeles Lakers",
+      "venue": "FedExForum",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 20,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Los Angeles Lakers · Basketball A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball A+"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2602764",
+      "name": "Orlando Magic vs New York Knicks",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-03-31T00:00:00Z",
+      "home": "Orlando Magic",
+      "away": "New York Knicks",
+      "venue": "Kia Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 20,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "New York Knicks · Basketball A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball A+"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2602765",
+      "name": "Utah Jazz vs Oklahoma City Thunder",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-03-31T01:00:00Z",
+      "home": "Utah Jazz",
+      "away": "Oklahoma City Thunder",
+      "venue": "Delta Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 16,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Oklahoma City Thunder · Basketball A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball A"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
     }
   ],
   "source_stats": [
@@ -82879,7 +82895,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 151,
+      "upcoming": 150,
       "status": "OK",
       "error": ""
     },
@@ -82894,7 +82910,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 162,
+      "upcoming": 160,
       "status": "OK",
       "error": ""
     },
@@ -83105,7 +83121,7 @@
         "2026-2027"
       ],
       "received": 385,
-      "upcoming": 263,
+      "upcoming": 261,
       "status": "OK",
       "error": ""
     },
@@ -83120,7 +83136,7 @@
         "2026-2027"
       ],
       "received": 180,
-      "upcoming": 18,
+      "upcoming": 24,
       "status": "OK",
       "error": ""
     },
@@ -83357,7 +83373,7 @@
         "2026-2027"
       ],
       "received": 1288,
-      "upcoming": 822,
+      "upcoming": 827,
       "status": "OK",
       "error": ""
     },
@@ -83403,7 +83419,7 @@
         "2027"
       ],
       "received": 421,
-      "upcoming": 75,
+      "upcoming": 69,
       "status": "OK",
       "error": ""
     },
@@ -83526,7 +83542,7 @@
         "full current"
       ],
       "received": 28,
-      "upcoming": 18,
+      "upcoming": 17,
       "status": "OK",
       "error": ""
     },
