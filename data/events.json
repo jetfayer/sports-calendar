@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:59:44.798834Z",
+  "updated_at": "2026-12-05T07:59:29.793355Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
@@ -7,432 +7,36 @@
   "hot_requires_trigger": true,
   "events": [
     {
-      "id": "2624996",
-      "name": "Durban City vs Azam",
+      "id": "2618743",
+      "name": "AC Rangers vs Novakin",
       "sport": "Soccer",
-      "league": "CAF Confederation Cup",
-      "league_id": "5057",
+      "league": "DR Congo Ligue 1",
+      "league_id": "4955",
       "season": "2026-2027",
-      "timestamp": "2026-12-04T16:00:00Z",
-      "home": "Durban City",
-      "away": "Azam",
-      "venue": "Chatsworth Stadium",
-      "country": "South Africa",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 6,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Confederation Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Confederation Cup"
-    },
-    {
-      "id": "2565591",
-      "name": "Besiktas Basketbol vs Panathinaikos BC",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T17:00:00Z",
-      "home": "Besiktas Basketbol",
-      "away": "Panathinaikos BC",
-      "venue": "Besiktas Akatlar Arena",
-      "country": "Turkey",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "EuroLeague Basketball",
-        "Panathinaikos Basketball · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2565592",
-      "name": "BC Žalgiris vs Dubai Basketball",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T18:00:00Z",
-      "home": "BC Žalgiris",
-      "away": "Dubai Basketball",
-      "venue": "Žalgiris Arena",
-      "country": "Lithuania",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2624755",
-      "name": "MC Alger vs Zamalek",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:00:00Z",
-      "home": "MC Alger",
-      "away": "Zamalek",
-      "venue": "Stade Ali-Ammar",
-      "country": "Algeria",
-      "status": "2H",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2565593",
-      "name": "Olympiacos BC vs Lyon-Villeurbanne",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:15:00Z",
-      "home": "Olympiacos BC",
-      "away": "Lyon-Villeurbanne",
-      "venue": "Peace and Friendship Stadium",
-      "country": "Greece",
+      "timestamp": "2026-12-05T12:00:00Z",
+      "home": "AC Rangers",
+      "away": "Novakin",
+      "venue": "Stade des Martyrs",
+      "country": "DR Congo",
       "status": "NS",
       "postponed": "no",
       "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "EuroLeague Basketball",
-        "Olympiacos Basketball · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2508828",
-      "name": "Bayern Munich vs Paderborn",
-      "sport": "Soccer",
-      "league": "German Bundesliga",
-      "league_id": "4331",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:30:00Z",
-      "home": "Bayern Munich",
-      "away": "Paderborn",
-      "venue": "Allianz Arena",
-      "country": "Germany",
-      "status": "2H",
-      "postponed": "no",
-      "participant_type": "Club",
       "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "German Bundesliga",
-        "Bayern Munich · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Bundesliga"
-    },
-    {
-      "id": "2565594",
-      "name": "Baskonia vs Maccabi Tel Aviv BC",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:30:00Z",
-      "home": "Baskonia",
-      "away": "Maccabi Tel Aviv BC",
-      "venue": "Fernando Buesa Arena",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2565595",
-      "name": "Virtus Pallacanestro Bologna vs KK Partizan",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:30:00Z",
-      "home": "Virtus Pallacanestro Bologna",
-      "away": "KK Partizan",
-      "venue": "Virtus Segafredo Arena",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2627999",
-      "name": "Wimborne Town vs Bradford City",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:30:00Z",
-      "home": "Wimborne Town",
-      "away": "Bradford City",
-      "venue": "New Cuthbury",
-      "country": "England",
-      "status": "2H",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
+      "region": "DRC",
       "tier": 2,
       "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2482273",
-      "name": "Bologna vs Roma",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:45:00Z",
-      "home": "Bologna",
-      "away": "Roma",
-      "venue": "Stadio Renato Dall'Ara",
-      "country": "Italy",
-      "status": "HT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Bologna · C",
-        "Roma · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Momentum club",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2489575",
-      "name": "Toulouse vs Paris Saint-Germain",
-      "sport": "Soccer",
-      "league": "French Ligue 1",
-      "league_id": "4334",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:45:00Z",
-      "home": "Toulouse",
-      "away": "Paris Saint-Germain",
-      "venue": "Stadium de Toulouse",
-      "country": "France",
-      "status": "HT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "French Ligue 1",
-        "Paris Saint-Germain · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Ligue 1"
-    },
-    {
-      "id": "2627988",
-      "name": "Wycombe Wanderers vs Milton Keynes Dons",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T19:45:00Z",
-      "home": "Wycombe Wanderers",
-      "away": "Milton Keynes Dons",
-      "venue": "Adams Park",
-      "country": "England",
-      "status": "HT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2506314",
-      "name": "Deportivo Alavés vs Espanyol",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2026-12-04T20:00:00Z",
-      "home": "Deportivo Alavés",
-      "away": "Espanyol",
-      "venue": "Estadio de Mendizorroza",
-      "country": "Spain",
-      "status": "1H",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
       "importance": 5,
       "importance_level": "normal",
       "importance_reasons": [
-        "Spanish La Liga"
+        "DR Congo Ligue 1"
       ],
       "priority_tags": [
         "Competition"
       ],
       "hot_triggers": [],
-      "drc_focus": false,
+      "drc_focus": true,
       "has_top_participant": false,
-      "source": "La Liga"
+      "source": "DR Congo Ligue 1"
     },
     {
       "id": "2616430",
@@ -632,6 +236,38 @@
       "source": "La Liga"
     },
     {
+      "id": "2616426",
+      "name": "Sanga Balende vs Butras",
+      "sport": "Soccer",
+      "league": "DR Congo Ligue 1",
+      "league_id": "4955",
+      "season": "2026-2027",
+      "timestamp": "2026-12-05T13:00:00Z",
+      "home": "Sanga Balende",
+      "away": "Butras",
+      "venue": "Stade des Martyrs",
+      "country": "DR Congo",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "DRC",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "DR Congo Ligue 1"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": true,
+      "has_top_participant": false,
+      "source": "DR Congo Ligue 1"
+    },
+    {
       "id": "2408225",
       "name": "Abu Dhabi Grand Prix Qualifying",
       "sport": "Motorsport",
@@ -662,38 +298,6 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "Formula 1"
-    },
-    {
-      "id": "2618743",
-      "name": "AC Rangers vs Novakin",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-05T14:00:00Z",
-      "home": "AC Rangers",
-      "away": "Novakin",
-      "venue": "Stade des Martyrs",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
     },
     {
       "id": "2616431",
@@ -11691,6 +11295,38 @@
       "source": "NBA"
     },
     {
+      "id": "2624765",
+      "name": "Pyramids vs Al-Hilal Omdurman",
+      "sport": "Soccer",
+      "league": "CAF Champions League",
+      "league_id": "4720",
+      "season": "2026-2027",
+      "timestamp": "2026-12-18T16:00:00Z",
+      "home": "Pyramids",
+      "away": "Al-Hilal Omdurman",
+      "venue": "30 June Stadium",
+      "country": "Egypt",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Continental",
+      "region": "Africa",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "CAF Champions League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "CAF Champions League"
+    },
+    {
       "id": "2482295",
       "name": "Frosinone vs Lazio",
       "sport": "Soccer",
@@ -11823,6 +11459,38 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "EuroLeague Basketball"
+    },
+    {
+      "id": "2624763",
+      "name": "Espérance de Tunis vs Atlético Petróleos",
+      "sport": "Soccer",
+      "league": "CAF Champions League",
+      "league_id": "4720",
+      "season": "2026-2027",
+      "timestamp": "2026-12-18T19:00:00Z",
+      "home": "Espérance de Tunis",
+      "away": "Atlético Petróleos",
+      "venue": "Stade Olympique Hammadi Agrebi",
+      "country": "Tunisia",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Continental",
+      "region": "Africa",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "CAF Champions League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "CAF Champions League"
     },
     {
       "id": "2508846",
@@ -13857,166 +13525,6 @@
       "source": "CAF Champions League"
     },
     {
-      "id": "2624768",
-      "name": "Colombe Sportive vs Orlando Pirates",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-19T16:00:00Z",
-      "home": "Colombe Sportive",
-      "away": "Orlando Pirates",
-      "venue": "Stade Municipal de Sangmélima",
-      "country": "Cameroon",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2624763",
-      "name": "Espérance de Tunis vs Atlético Petróleos",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-19T16:00:00Z",
-      "home": "Espérance de Tunis",
-      "away": "Atlético Petróleos",
-      "venue": "Stade Olympique Hammadi Agrebi",
-      "country": "Tunisia",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2624767",
-      "name": "Maghreb Fez vs Horoya",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-19T16:00:00Z",
-      "home": "Maghreb Fez",
-      "away": "Horoya",
-      "venue": "Complexe Sportif de Fès",
-      "country": "Morocco",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2624765",
-      "name": "Pyramids vs Al-Hilal Omdurman",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-19T16:00:00Z",
-      "home": "Pyramids",
-      "away": "Al-Hilal Omdurman",
-      "venue": "30 June Stadium",
-      "country": "Egypt",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2624762",
-      "name": "RS Berkane vs Simba",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-19T16:00:00Z",
-      "home": "RS Berkane",
-      "away": "Simba",
-      "venue": "Stade Municipal de Berkane",
-      "country": "Morocco",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
       "id": "2624766",
       "name": "Zamalek vs Young Africans",
       "sport": "Soccer",
@@ -14251,6 +13759,70 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Bundesliga"
+    },
+    {
+      "id": "2624767",
+      "name": "Maghreb Fez vs Horoya",
+      "sport": "Soccer",
+      "league": "CAF Champions League",
+      "league_id": "4720",
+      "season": "2026-2027",
+      "timestamp": "2026-12-19T19:00:00Z",
+      "home": "Maghreb Fez",
+      "away": "Horoya",
+      "venue": "Complexe Sportif de Fès",
+      "country": "Morocco",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Continental",
+      "region": "Africa",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "CAF Champions League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "CAF Champions League"
+    },
+    {
+      "id": "2624762",
+      "name": "RS Berkane vs Simba",
+      "sport": "Soccer",
+      "league": "CAF Champions League",
+      "league_id": "4720",
+      "season": "2026-2027",
+      "timestamp": "2026-12-19T19:00:00Z",
+      "home": "RS Berkane",
+      "away": "Simba",
+      "venue": "Stade Municipal de Berkane",
+      "country": "Morocco",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Continental",
+      "region": "Africa",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "CAF Champions League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "CAF Champions League"
     },
     {
       "id": "2624998",
@@ -15091,6 +14663,38 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "La Liga"
+    },
+    {
+      "id": "2624768",
+      "name": "Colombe Sportive vs Orlando Pirates",
+      "sport": "Soccer",
+      "league": "CAF Champions League",
+      "league_id": "4720",
+      "season": "2026-2027",
+      "timestamp": "2026-12-20T16:00:00Z",
+      "home": "Colombe Sportive",
+      "away": "Orlando Pirates",
+      "venue": "Stade Municipal de Sangmélima",
+      "country": "Cameroon",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Continental",
+      "region": "Africa",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "CAF Champions League"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "CAF Champions League"
     },
     {
       "id": "2624769",
@@ -82632,6 +82236,72 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "Ligue 1"
+    },
+    {
+      "id": "2602793",
+      "name": "Oklahoma City Thunder vs New Orleans Pelicans",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-04-03T21:00:00Z",
+      "home": "Oklahoma City Thunder",
+      "away": "New Orleans Pelicans",
+      "venue": "Paycom Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 16,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Oklahoma City Thunder · Basketball A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball A"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2602794",
+      "name": "Orlando Magic vs Washington Wizards",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-04-03T23:00:00Z",
+      "home": "Orlando Magic",
+      "away": "Washington Wizards",
+      "venue": "Kia Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 6,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "NBA"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "NBA"
     }
   ],
   "source_stats": [
@@ -82661,7 +82331,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 148,
+      "upcoming": 147,
       "status": "OK",
       "error": ""
     },
@@ -82676,7 +82346,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 160,
+      "upcoming": 159,
       "status": "OK",
       "error": ""
     },
@@ -82691,7 +82361,7 @@
         "2026-2027"
       ],
       "received": 306,
-      "upcoming": 153,
+      "upcoming": 152,
       "status": "OK",
       "error": ""
     },
@@ -82706,7 +82376,7 @@
         "2026-2027"
       ],
       "received": 306,
-      "upcoming": 126,
+      "upcoming": 125,
       "status": "OK",
       "error": ""
     },
@@ -82721,7 +82391,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 20,
+      "upcoming": 18,
       "status": "OK",
       "error": ""
     },
@@ -82858,7 +82528,7 @@
         "2026-2027"
       ],
       "received": 137,
-      "upcoming": 39,
+      "upcoming": 38,
       "status": "OK",
       "error": ""
     },
@@ -82873,7 +82543,7 @@
         "2026-2027"
       ],
       "received": 128,
-      "upcoming": 41,
+      "upcoming": 40,
       "status": "OK",
       "error": ""
     },
@@ -82888,7 +82558,7 @@
         "2026-2027"
       ],
       "received": 385,
-      "upcoming": 251,
+      "upcoming": 252,
       "status": "OK",
       "error": ""
     },
@@ -83140,7 +82810,7 @@
         "2026-2027"
       ],
       "received": 1288,
-      "upcoming": 825,
+      "upcoming": 827,
       "status": "OK",
       "error": ""
     },
@@ -83155,7 +82825,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 205,
+      "upcoming": 200,
       "status": "OK",
       "error": ""
     },
