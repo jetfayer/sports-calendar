@@ -1,790 +1,11 @@
 {
-  "updated_at": "2026-12-06T20:41:09.916003Z",
+  "updated_at": "2026-12-07T08:27:26.198242Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2506311",
-      "name": "Athletic Bilbao vs Real Madrid",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T15:15:00Z",
-      "home": "Athletic Bilbao",
-      "away": "Real Madrid",
-      "venue": "San Mamés Barria",
-      "country": "Spain",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 26,
-      "importance_level": "interesting",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Athletic Club · B",
-        "Real Madrid · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2627990",
-      "name": "Crewe Alexandra vs Plymouth Argyle",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T15:15:00Z",
-      "home": "Crewe Alexandra",
-      "away": "Plymouth Argyle",
-      "venue": "Mornflake Stadium",
-      "country": "England",
-      "status": "ET",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2624760",
-      "name": "Colombe Sportive vs Simba",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T16:00:00Z",
-      "home": "Colombe Sportive",
-      "away": "Simba",
-      "venue": "Stade Municipal de Sangmélima",
-      "country": "Cameroon",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2624759",
-      "name": "Horoya vs Pyramids",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T16:00:00Z",
-      "home": "Horoya",
-      "away": "Pyramids",
-      "venue": "Centre Sportif de Yorokoguia",
-      "country": "Guinea",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2624992",
-      "name": "ASC Kara vs Al Ahly",
-      "sport": "Soccer",
-      "league": "CAF Confederation Cup",
-      "league_id": "5057",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T16:00:00Z",
-      "home": "ASC Kara",
-      "away": "Al Ahly",
-      "venue": "",
-      "country": "Togo",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 6,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Confederation Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Confederation Cup"
-    },
-    {
-      "id": "2624994",
-      "name": "Réal Bamako vs CS Sfaxien",
-      "sport": "Soccer",
-      "league": "CAF Confederation Cup",
-      "league_id": "5057",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T16:00:00Z",
-      "home": "Réal Bamako",
-      "away": "CS Sfaxien",
-      "venue": "",
-      "country": "Mali",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 6,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Confederation Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Confederation Cup"
-    },
-    {
-      "id": "2489573",
-      "name": "Rennes vs Brest",
-      "sport": "Soccer",
-      "league": "French Ligue 1",
-      "league_id": "4334",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T16:15:00Z",
-      "home": "Rennes",
-      "away": "Brest",
-      "venue": "Roazhon Park",
-      "country": "France",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "French Ligue 1",
-        "Brest · C"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Momentum club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Ligue 1"
-    },
-    {
-      "id": "2494134",
-      "name": "Tottenham Hotspur vs Arsenal",
-      "sport": "Soccer",
-      "league": "English Premier League",
-      "league_id": "4328",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T16:30:00Z",
-      "home": "Tottenham Hotspur",
-      "away": "Arsenal",
-      "venue": "Tottenham Hotspur Stadium",
-      "country": "England",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 45,
-      "importance_level": "hot",
-      "importance_reasons": [
-        "English Premier League",
-        "North London derby"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Rivalry"
-      ],
-      "hot_triggers": [
-        "Marquee rivalry"
-      ],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "English Premier League"
-    },
-    {
-      "id": "2508836",
-      "name": "Elversberg vs Stuttgart",
-      "sport": "Soccer",
-      "league": "German Bundesliga",
-      "league_id": "4331",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T16:30:00Z",
-      "home": "Elversberg",
-      "away": "Stuttgart",
-      "venue": "Waldstadion Kaiserlinde",
-      "country": "Germany",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "German Bundesliga",
-        "VfB Stuttgart · C"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Momentum club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Bundesliga"
-    },
-    {
-      "id": "2482272",
-      "name": "Juventus vs Udinese",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T17:00:00Z",
-      "home": "Juventus",
-      "away": "Udinese",
-      "venue": "Allianz Stadium Turin",
-      "country": "Italy",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Juventus · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2506315",
-      "name": "Getafe vs Valencia",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T17:30:00Z",
-      "home": "Getafe",
-      "away": "Valencia",
-      "venue": "Estadio Coliseum",
-      "country": "Spain",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Spanish La Liga"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "La Liga"
-    },
-    {
-      "id": "2628000",
-      "name": "Plymouth Parkway vs Barnet",
-      "sport": "Soccer",
-      "league": "FA Cup",
-      "league_id": "4482",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T17:30:00Z",
-      "home": "Plymouth Parkway",
-      "away": "Barnet",
-      "venue": "Bolitho Park",
-      "country": "England",
-      "status": "ET",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "FA Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "FA Cup"
-    },
-    {
-      "id": "2624761",
-      "name": "Nouadhibou vs Espérance de Tunis",
-      "sport": "Soccer",
-      "league": "CAF Champions League",
-      "league_id": "4720",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T19:00:00Z",
-      "home": "Nouadhibou",
-      "away": "Espérance de Tunis",
-      "venue": "Stade Municipal de Nouadhibou",
-      "country": "Mauritania",
-      "status": "2H",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Africa",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "CAF Champions League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "CAF Champions League"
-    },
-    {
-      "id": "2489571",
-      "name": "Marseille vs Nice",
-      "sport": "Soccer",
-      "league": "French Ligue 1",
-      "league_id": "4334",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T19:45:00Z",
-      "home": "Marseille",
-      "away": "Nice",
-      "venue": "Orange Vélodrome",
-      "country": "France",
-      "status": "HT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 22,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "French Ligue 1",
-        "Marseille · A",
-        "Nice · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Ligue 1"
-    },
-    {
-      "id": "2482269",
-      "name": "AC Milan vs Parma",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T19:45:00Z",
-      "home": "AC Milan",
-      "away": "Parma",
-      "venue": "Stadio Giuseppe Meazza",
-      "country": "Italy",
-      "status": "1H",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "AC Milan · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2506310",
-      "name": "Atlético Madrid vs Real Betis",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T20:00:00Z",
-      "home": "Atlético Madrid",
-      "away": "Real Betis",
-      "venue": "Riyadh Air Metropolitano",
-      "country": "Spain",
-      "status": "1H",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 22,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Atlético Madrid · A",
-        "Real Betis · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2633718",
-      "name": "Houston Rockets vs Phoenix Suns",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T20:30:00Z",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
-      "venue": "Toyota Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 13,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Phoenix Suns · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2633719",
-      "name": "Utah Jazz vs Milwaukee Bucks",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T22:00:00Z",
-      "home": "Utah Jazz",
-      "away": "Milwaukee Bucks",
-      "venue": "Delta Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Milwaukee Bucks · Basketball A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2633721",
-      "name": "New York Knicks vs Washington Wizards",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T23:00:00Z",
-      "home": "New York Knicks",
-      "away": "Washington Wizards",
-      "venue": "Madison Square Garden",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 20,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "New York Knicks · Basketball A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A+"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2633720",
-      "name": "Cleveland Cavaliers vs Orlando Magic",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-06T23:00:00Z",
-      "home": "Cleveland Cavaliers",
-      "away": "Orlando Magic",
-      "venue": "Rocket Arena",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Cleveland Cavaliers · Basketball A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2633723",
-      "name": "Oklahoma City Thunder vs Los Angeles Lakers",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-07T00:00:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Los Angeles Lakers",
-      "venue": "Paycom Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 34,
-      "importance_level": "interesting",
-      "importance_reasons": [
-        "NBA",
-        "Oklahoma City Thunder · Basketball A",
-        "Los Angeles Lakers · Basketball A+",
-        "Strong basketball matchup"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A",
-        "Basketball A+",
-        "Top matchup"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2633722",
-      "name": "Minnesota Timberwolves vs Los Angeles Clippers",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-07T00:00:00Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Clippers",
-      "venue": "Target Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 20,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Minnesota Timberwolves · Basketball B",
-        "Los Angeles Clippers · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2633724",
-      "name": "Denver Nuggets vs Sacramento Kings",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-07T02:00:00Z",
-      "home": "Denver Nuggets",
-      "away": "Sacramento Kings",
-      "venue": "Ball Arena",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Denver Nuggets · Basketball A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
     {
       "id": "2616434",
       "name": "New Soger vs Malole",
@@ -3530,6 +2751,38 @@
       "source": "NBA"
     },
     {
+      "id": "2646440",
+      "name": "Philadelphia 76ers vs Detroit Pistons",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2026-12-11T00:00:00Z",
+      "home": "Philadelphia 76ers",
+      "away": "Detroit Pistons",
+      "venue": "Xfinity Mobile Arena",
+      "country": "United States",
+      "status": "",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 6,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "NBA"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "NBA"
+    },
+    {
       "id": "2633731",
       "name": "Washington Wizards vs Indiana Pacers",
       "sport": "Basketball",
@@ -3627,6 +2880,40 @@
       "hot_triggers": [],
       "drc_focus": false,
       "has_top_participant": false,
+      "source": "NBA"
+    },
+    {
+      "id": "2646441",
+      "name": "Dallas Mavericks vs Portland Trail Blazers",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2026-12-11T01:00:00Z",
+      "home": "Dallas Mavericks",
+      "away": "Portland Trail Blazers",
+      "venue": "American Airlines Center",
+      "country": "United States",
+      "status": "",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 16,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Dallas Mavericks · Basketball A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball A"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
       "source": "NBA"
     },
     {
@@ -81977,6 +81264,106 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "NBA"
+    },
+    {
+      "id": "2616013",
+      "name": "Cleveland Cavaliers vs Brooklyn Nets",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-04-05T23:00:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "Brooklyn Nets",
+      "venue": "Rocket Arena",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 16,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Cleveland Cavaliers · Basketball A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball A"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2616014",
+      "name": "Orlando Magic vs Miami Heat",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-04-05T23:00:00Z",
+      "home": "Orlando Magic",
+      "away": "Miami Heat",
+      "venue": "Kia Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 13,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Miami Heat · Basketball B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Basketball B"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2616626",
+      "name": "New Orleans Pelicans vs Washington Wizards",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2027-04-06T00:00:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Washington Wizards",
+      "venue": "Smoothie King Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 6,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "NBA"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "NBA"
     }
   ],
   "source_stats": [
@@ -81991,7 +81378,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 161,
+      "upcoming": 160,
       "status": "OK",
       "error": ""
     },
@@ -82006,7 +81393,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 152,
+      "upcoming": 149,
       "status": "OK",
       "error": ""
     },
@@ -82021,7 +81408,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 164,
+      "upcoming": 162,
       "status": "OK",
       "error": ""
     },
@@ -82036,7 +81423,7 @@
         "2026-2027"
       ],
       "received": 306,
-      "upcoming": 145,
+      "upcoming": 144,
       "status": "OK",
       "error": ""
     },
@@ -82051,7 +81438,7 @@
         "2026-2027"
       ],
       "received": 306,
-      "upcoming": 119,
+      "upcoming": 117,
       "status": "OK",
       "error": ""
     },
@@ -82066,7 +81453,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 3,
+      "upcoming": 1,
       "status": "OK",
       "error": ""
     },
@@ -82202,7 +81589,7 @@
         "2026-2027"
       ],
       "received": 137,
-      "upcoming": 35,
+      "upcoming": 32,
       "status": "OK",
       "error": ""
     },
@@ -82217,7 +81604,7 @@
         "2026-2027"
       ],
       "received": 128,
-      "upcoming": 35,
+      "upcoming": 33,
       "status": "OK",
       "error": ""
     },
@@ -82483,8 +81870,8 @@
       "seasons_tried": [
         "2026-2027"
       ],
-      "received": 1288,
-      "upcoming": 840,
+      "received": 1290,
+      "upcoming": 838,
       "status": "OK",
       "error": ""
     },
@@ -82575,7 +81962,7 @@
       "seasons_tried": [
         "2026"
       ],
-      "received": 129,
+      "received": 128,
       "upcoming": 4,
       "status": "OK",
       "error": ""
