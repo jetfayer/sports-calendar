@@ -1,432 +1,11 @@
 {
-  "updated_at": "2026-12-11T15:18:48.124640Z",
+  "updated_at": "2026-12-12T09:44:32.418075Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2616443",
-      "name": "Malole vs Butras",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T11:00:00Z",
-      "home": "Malole",
-      "away": "Butras",
-      "venue": "Stade des Jeunes",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2616445",
-      "name": "Blessing Lualaba vs Don Bosco",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T13:00:00Z",
-      "home": "Blessing Lualaba",
-      "away": "Don Bosco",
-      "venue": "Stade Dominique Diur",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2616444",
-      "name": "Lubumbashi Sport vs Simba Kolwezi",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T13:00:00Z",
-      "home": "Lubumbashi Sport",
-      "away": "Simba Kolwezi",
-      "venue": "Stade Frédéric-Kibassa-Maliba",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2616446",
-      "name": "Tanganyika vs Manika",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T13:00:00Z",
-      "home": "Tanganyika",
-      "away": "Manika",
-      "venue": "Stade Frédéric-Kibassa-Maliba",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2565601",
-      "name": "Dubai Basketball vs Besiktas Basketbol",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T16:00:00Z",
-      "home": "Dubai Basketball",
-      "away": "Besiktas Basketbol",
-      "venue": "Coca-Cola Arena",
-      "country": "United Arab Emirates",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2565602",
-      "name": "Panathinaikos BC vs Olympiacos BC",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T19:15:00Z",
-      "home": "Panathinaikos BC",
-      "away": "Olympiacos BC",
-      "venue": "Telekom Center Athens",
-      "country": "Greece",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "EuroLeague Basketball",
-        "Panathinaikos Basketball · Basketball B",
-        "Olympiacos Basketball · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2508843",
-      "name": "Hamburg vs Schalke 04",
-      "sport": "Soccer",
-      "league": "German Bundesliga",
-      "league_id": "4331",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T19:30:00Z",
-      "home": "Hamburg",
-      "away": "Schalke 04",
-      "venue": "Volksparkstadion",
-      "country": "Germany",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "German Bundesliga"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Bundesliga"
-    },
-    {
-      "id": "2565604",
-      "name": "Virtus Pallacanestro Bologna vs Maccabi Tel Aviv BC",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T19:30:00Z",
-      "home": "Virtus Pallacanestro Bologna",
-      "away": "Maccabi Tel Aviv BC",
-      "venue": "Virtus Segafredo Arena",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2489585",
-      "name": "Auxerre vs Toulouse",
-      "sport": "Soccer",
-      "league": "French Ligue 1",
-      "league_id": "4334",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T19:45:00Z",
-      "home": "Auxerre",
-      "away": "Toulouse",
-      "venue": "Stade de l'Abbé Deschamps",
-      "country": "France",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "French Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Ligue 1"
-    },
-    {
-      "id": "2565605",
-      "name": "KK Partizan vs FC Barcelona Basquet",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T19:45:00Z",
-      "home": "KK Partizan",
-      "away": "FC Barcelona Basquet",
-      "venue": "Belgrade Arena",
-      "country": "Serbia",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2482281",
-      "name": "Udinese vs Frosinone",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T19:45:00Z",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "venue": "Bluenergy Stadium",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Italian Serie A"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Serie A"
-    },
-    {
-      "id": "2610091",
-      "name": "Tyson Fury vs Anthony Joshua",
-      "sport": "Fighting",
-      "league": "Boxing",
-      "league_id": "4445",
-      "season": "2026",
-      "timestamp": "2026-12-11T20:00:00Z",
-      "home": "",
-      "away": "",
-      "venue": "Principality Stadium",
-      "country": "United Kingdom",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Individual",
-      "competition_group": "Tour/Event",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 25,
-      "importance_level": "interesting",
-      "importance_reasons": [
-        "Two priority fighters"
-      ],
-      "priority_tags": [
-        "Top matchup"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Boxing"
-    },
-    {
-      "id": "2506328",
-      "name": "Elche vs Sevilla",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2026-12-11T20:00:00Z",
-      "home": "Elche",
-      "away": "Sevilla",
-      "venue": "Estadio Martínez Valero",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Sevilla · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
     {
       "id": "2619168",
       "name": "Dmitry Bivol vs Callum Smith",
@@ -3532,76 +3111,6 @@
       "source": "EuroLeague Basketball"
     },
     {
-      "id": "2625267",
-      "name": "Liverpool vs Bournemouth",
-      "sport": "Soccer",
-      "league": "EFL Cup",
-      "league_id": "4570",
-      "season": "2026-2027",
-      "timestamp": "2026-12-15T19:45:00Z",
-      "home": "Liverpool",
-      "away": "Bournemouth",
-      "venue": "Anfield",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 20,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "EFL Cup",
-        "Liverpool · A+",
-        "AFC Bournemouth · C"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee",
-        "Momentum club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "EFL Cup"
-    },
-    {
-      "id": "2625268",
-      "name": "Manchester City vs Bradford City",
-      "sport": "Soccer",
-      "league": "EFL Cup",
-      "league_id": "4570",
-      "season": "2026-2027",
-      "timestamp": "2026-12-15T19:45:00Z",
-      "home": "Manchester City",
-      "away": "Bradford City",
-      "venue": "Etihad Stadium",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "EFL Cup",
-        "Manchester City · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "EFL Cup"
-    },
-    {
       "id": "2565610",
       "name": "Paris Basketball vs Olympiacos BC",
       "sport": "Basketball",
@@ -3670,16 +3179,16 @@
       "source": "EuroLeague Basketball"
     },
     {
-      "id": "2625269",
-      "name": "Crystal Palace vs Sunderland",
+      "id": "2625268",
+      "name": "Manchester City vs Bradford City",
       "sport": "Soccer",
       "league": "EFL Cup",
       "league_id": "4570",
       "season": "2026-2027",
-      "timestamp": "2026-12-15T19:45:00Z",
-      "home": "Crystal Palace",
-      "away": "Sunderland",
-      "venue": "Selhurst Park",
+      "timestamp": "2026-12-15T20:00:00Z",
+      "home": "Manchester City",
+      "away": "Bradford City",
+      "venue": "Etihad Stadium",
       "country": "England",
       "status": "NS",
       "postponed": "no",
@@ -3688,52 +3197,19 @@
       "region": "Europe",
       "tier": 2,
       "stage": "Regular",
-      "importance": 10,
+      "importance": 16,
       "importance_level": "watch",
       "importance_reasons": [
         "EFL Cup",
-        "Crystal Palace · C",
-        "Sunderland · C"
+        "Manchester City · A+"
       ],
       "priority_tags": [
         "Competition",
-        "Momentum club"
+        "Global marquee"
       ],
       "hot_triggers": [],
       "drc_focus": false,
       "has_top_participant": true,
-      "source": "EFL Cup"
-    },
-    {
-      "id": "2625490",
-      "name": "Fleetwood Town vs Everton",
-      "sport": "Soccer",
-      "league": "EFL Cup",
-      "league_id": "4570",
-      "season": "2026-2027",
-      "timestamp": "2026-12-15T19:45:00Z",
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "venue": "Highbury Stadium",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EFL Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
       "source": "EFL Cup"
     },
     {
@@ -4205,6 +3681,41 @@
       "source": "EuroLeague Basketball"
     },
     {
+      "id": "2625269",
+      "name": "Crystal Palace vs Sunderland",
+      "sport": "Soccer",
+      "league": "EFL Cup",
+      "league_id": "4570",
+      "season": "2026-2027",
+      "timestamp": "2026-12-16T19:30:00Z",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "venue": "Selhurst Park",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 10,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "EFL Cup",
+        "Crystal Palace · C",
+        "Sunderland · C"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Momentum club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "EFL Cup"
+    },
+    {
       "id": "2565614",
       "name": "Baskonia vs FC Barcelona Basquet",
       "sport": "Basketball",
@@ -4235,6 +3746,42 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "EuroLeague Basketball"
+    },
+    {
+      "id": "2625267",
+      "name": "Liverpool vs Bournemouth",
+      "sport": "Soccer",
+      "league": "EFL Cup",
+      "league_id": "4570",
+      "season": "2026-2027",
+      "timestamp": "2026-12-16T20:00:00Z",
+      "home": "Liverpool",
+      "away": "Bournemouth",
+      "venue": "Anfield",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 20,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "EFL Cup",
+        "Liverpool · A+",
+        "AFC Bournemouth · C"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Global marquee",
+        "Momentum club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "EFL Cup"
     },
     {
       "id": "2605681",
@@ -5791,6 +5338,38 @@
       "source": "UEFA Conference League"
     },
     {
+      "id": "2625490",
+      "name": "Fleetwood Town vs Everton",
+      "sport": "Soccer",
+      "league": "EFL Cup",
+      "league_id": "4570",
+      "season": "2026-2027",
+      "timestamp": "2026-12-17T20:00:00Z",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "venue": "Highbury Stadium",
+      "country": "England",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "EFL Cup"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "EFL Cup"
+    },
+    {
       "id": "2602031",
       "name": "Philadelphia 76ers vs Dallas Mavericks",
       "sport": "Basketball",
@@ -6513,17 +6092,17 @@
       "source": "Coupe de France"
     },
     {
-      "id": "2602035",
-      "name": "Miami Heat vs Los Angeles Clippers",
+      "id": "2602039",
+      "name": "Toronto Raptors vs Golden State Warriors",
       "sport": "Basketball",
       "league": "NBA",
       "league_id": "4387",
       "season": "2026-2027",
       "timestamp": "2026-12-19T00:00:00Z",
-      "home": "Miami Heat",
-      "away": "Los Angeles Clippers",
-      "venue": "Kaseya Center",
-      "country": "United States",
+      "home": "Toronto Raptors",
+      "away": "Golden State Warriors",
+      "venue": "Scotiabank Arena",
+      "country": "Canada",
       "status": "NS",
       "postponed": "no",
       "participant_type": "Club",
@@ -6535,12 +6114,11 @@
       "importance_level": "watch",
       "importance_reasons": [
         "NBA",
-        "Miami Heat · Basketball B",
-        "Los Angeles Clippers · Basketball B"
+        "Golden State Warriors · Basketball A+"
       ],
       "priority_tags": [
         "Competition",
-        "Basketball B"
+        "Basketball A+"
       ],
       "hot_triggers": [],
       "drc_focus": false,
@@ -6639,40 +6217,6 @@
       "importance_reasons": [
         "NBA",
         "Boston Celtics · Basketball A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A+"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2602039",
-      "name": "Toronto Raptors vs Golden State Warriors",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-19T00:30:00Z",
-      "home": "Toronto Raptors",
-      "away": "Golden State Warriors",
-      "venue": "Scotiabank Arena",
-      "country": "Canada",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 20,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Golden State Warriors · Basketball A+"
       ],
       "priority_tags": [
         "Competition",
@@ -6814,6 +6358,41 @@
       "priority_tags": [
         "Competition",
         "Basketball A",
+        "Basketball B"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "NBA"
+    },
+    {
+      "id": "2602035",
+      "name": "Miami Heat vs Los Angeles Clippers",
+      "sport": "Basketball",
+      "league": "NBA",
+      "league_id": "4387",
+      "season": "2026-2027",
+      "timestamp": "2026-12-19T01:00:00Z",
+      "home": "Miami Heat",
+      "away": "Los Angeles Clippers",
+      "venue": "Kaseya Center",
+      "country": "United States",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "North America",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 20,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "NBA",
+        "Miami Heat · Basketball B",
+        "Los Angeles Clippers · Basketball B"
+      ],
+      "priority_tags": [
+        "Competition",
         "Basketball B"
       ],
       "hot_triggers": [],
@@ -82427,6 +82006,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "Ligue 1"
+    },
+    {
+      "id": "2607659",
+      "name": "Japanese Grand Prix",
+      "sport": "Motorsport",
+      "league": "Formula 1",
+      "league_id": "4370",
+      "season": "2027",
+      "timestamp": "2027-04-11T00:00:00Z",
+      "home": "",
+      "away": "",
+      "venue": "Suzuka International Racing Course",
+      "country": "Japan",
+      "status": "",
+      "postponed": "no",
+      "participant_type": "Individual",
+      "competition_group": "Tour/Event",
+      "region": "Global",
+      "tier": 1,
+      "stage": "Race",
+      "importance": 14,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Formula 1 race"
+      ],
+      "priority_tags": [
+        "Race"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Formula 1"
     }
   ],
   "source_stats": [
@@ -82456,7 +82067,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 148,
+      "upcoming": 147,
       "status": "OK",
       "error": ""
     },
@@ -82471,7 +82082,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 160,
+      "upcoming": 159,
       "status": "OK",
       "error": ""
     },
@@ -82486,7 +82097,7 @@
         "2026-2027"
       ],
       "received": 306,
-      "upcoming": 153,
+      "upcoming": 152,
       "status": "OK",
       "error": ""
     },
@@ -82501,7 +82112,7 @@
         "2026-2027"
       ],
       "received": 306,
-      "upcoming": 126,
+      "upcoming": 125,
       "status": "OK",
       "error": ""
     },
@@ -82682,7 +82293,7 @@
         "2026-2027"
       ],
       "received": 385,
-      "upcoming": 234,
+      "upcoming": 230,
       "status": "OK",
       "error": ""
     },
@@ -82949,7 +82560,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 214,
+      "upcoming": 210,
       "status": "OK",
       "error": ""
     },
@@ -83026,7 +82637,7 @@
         "2026"
       ],
       "received": 133,
-      "upcoming": 9,
+      "upcoming": 8,
       "status": "OK",
       "error": ""
     },
@@ -83042,7 +82653,7 @@
         "2027"
       ],
       "received": 169,
-      "upcoming": 7,
+      "upcoming": 8,
       "status": "OK",
       "error": ""
     },
