@@ -1,891 +1,11 @@
 {
-  "updated_at": "2026-12-17T22:13:22.993376Z",
+  "updated_at": "2026-12-18T05:33:34.670985Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2565616",
-      "name": "Fenerbahçe Basketbol vs Maccabi Tel Aviv BC",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T17:45:00Z",
-      "home": "Fenerbahçe Basketbol",
-      "away": "Maccabi Tel Aviv BC",
-      "venue": "Ülker Sports Arena",
-      "country": "Turkey",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2565617",
-      "name": "Hapoel Tel Aviv BC vs BC Žalgiris",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T18:00:00Z",
-      "home": "Hapoel Tel Aviv BC",
-      "away": "BC Žalgiris",
-      "venue": "Arena 8888 Sofia",
-      "country": "Bulgaria",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2646274",
-      "name": "Cádiz vs Sporting de Gijón",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T18:00:00Z",
-      "home": "Cádiz",
-      "away": "Sporting de Gijón",
-      "venue": "Estadio Nuevo Mirandilla",
-      "country": "Spain",
-      "status": "ET",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Copa del Rey"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2646272",
-      "name": "FC Andorra vs Tenerife",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T18:00:00Z",
-      "home": "FC Andorra",
-      "away": "Tenerife",
-      "venue": "Estadi Nacional d'Andorra",
-      "country": "Andorra",
-      "status": "P",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Copa del Rey"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2565618",
-      "name": "Lyon-Villeurbanne vs Dubai Basketball",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T19:00:00Z",
-      "home": "Lyon-Villeurbanne",
-      "away": "Dubai Basketball",
-      "venue": "LDLC Arena",
-      "country": "France",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EuroLeague Basketball"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2565619",
-      "name": "Real Madrid Baloncesto vs Valencia Basket",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T19:45:00Z",
-      "home": "Real Madrid Baloncesto",
-      "away": "Valencia Basket",
-      "venue": "Palacio de Deportes de la Comunidad de Madrid",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "EuroLeague Basketball",
-        "Real Madrid Basketball · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "EuroLeague Basketball"
-    },
-    {
-      "id": "2594709",
-      "name": "Monaco vs Lincoln Red Imps",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Monaco",
-      "away": "Lincoln Red Imps",
-      "venue": "Stade Louis II",
-      "country": "Monaco",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 17,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "UEFA Conference League",
-        "Monaco · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2646276",
-      "name": "Real Ávila vs Real Madrid",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Real Ávila",
-      "away": "Real Madrid",
-      "venue": "Estadio Municipal Adolfo Suárez",
-      "country": "Spain",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Real Madrid · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2594714",
-      "name": "Ajax vs Getafe",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Ajax",
-      "away": "Getafe",
-      "venue": "Johan Cruijff ArenA",
-      "country": "The Netherlands",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 14,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "UEFA Conference League",
-        "Ajax · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594741",
-      "name": "Atalanta vs Mjällby",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Atalanta",
-      "away": "Mjällby",
-      "venue": "New Balance Arena",
-      "country": "Italy",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 14,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "UEFA Conference League",
-        "Atalanta · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594718",
-      "name": "Braga vs Egnatia",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Braga",
-      "away": "Egnatia",
-      "venue": "Estádio Municipal de Braga",
-      "country": "Portugal",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 11,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "UEFA Conference League",
-        "Braga · C"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Momentum club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594806",
-      "name": "Kauno Žalgiris vs Freiburg",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Kauno Žalgiris",
-      "away": "Freiburg",
-      "venue": "Dariaus ir Girėno stadionas",
-      "country": "Lithuania",
-      "status": "2H",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 11,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "UEFA Conference League",
-        "SC Freiburg · C"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Momentum club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2646275",
-      "name": "Granada vs Athletic Bilbao",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Granada",
-      "away": "Athletic Bilbao",
-      "venue": "Estadio Municipal Nuevo Los Cármenes",
-      "country": "Spain",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Athletic Club · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2594799",
-      "name": "Borac Banja Luka vs Riga FC",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Borac Banja Luka",
-      "away": "Riga FC",
-      "venue": "Gradski stadion Banja Luka",
-      "country": "Bosnia and Herzegovina",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594775",
-      "name": "CSKA Sofia vs Thun",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "CSKA Sofia",
-      "away": "Thun",
-      "venue": "Vasil Levski National Stadium",
-      "country": "Bulgaria",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594747",
-      "name": "Crvena Zvezda vs Trabzonspor",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Crvena Zvezda",
-      "away": "Trabzonspor",
-      "venue": "Stadion Rajko Mitić",
-      "country": "Serbia",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594726",
-      "name": "FC Midtjylland vs Hajduk Split",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "FC Midtjylland",
-      "away": "Hajduk Split",
-      "venue": "MCH Arena",
-      "country": "Denmark",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594730",
-      "name": "FC Nordsjælland vs KuPS",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "FC Nordsjælland",
-      "away": "KuPS",
-      "venue": "Right to Dream Park",
-      "country": "Denmark",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594758",
-      "name": "Gent vs Brann",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Gent",
-      "away": "Brann",
-      "venue": "Planet Group Arena",
-      "country": "Belgium",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Group",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594795",
-      "name": "Inter Club d'Escaldes vs AGF Aarhus",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Inter Club d'Escaldes",
-      "away": "AGF Aarhus",
-      "venue": "Nou Estadi a Encamp",
-      "country": "Andorra",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594784",
-      "name": "Jablonec vs Iberia 1999",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Jablonec",
-      "away": "Iberia 1999",
-      "venue": "Stadion Střelnice",
-      "country": "Czechia",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594750",
-      "name": "Lugano vs Sint-Truiden",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Lugano",
-      "away": "Sint-Truiden",
-      "venue": "AIL Arena",
-      "country": "Switzerland",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594800",
-      "name": "Pafos vs Heart of Midlothian",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Pafos",
-      "away": "Heart of Midlothian",
-      "venue": "Alphamega Stadium",
-      "country": "Cyprus",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594755",
-      "name": "Panathinaikos vs Brighton and Hove Albion",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Panathinaikos",
-      "away": "Brighton and Hove Albion",
-      "venue": "Olympic Stadium Athens",
-      "country": "Greece",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594737",
-      "name": "Twente vs Kairat Almaty",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Twente",
-      "away": "Kairat Almaty",
-      "venue": "De Grolsch Veste",
-      "country": "The Netherlands",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2594761",
-      "name": "Universitatea Craiova vs FC Copenhagen",
-      "sport": "Soccer",
-      "league": "UEFA Conference League",
-      "league_id": "5071",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Universitatea Craiova",
-      "away": "FC Copenhagen",
-      "venue": "Stadionul Ion Oblemenco",
-      "country": "Romania",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 7,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "UEFA Conference League"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "UEFA Conference League"
-    },
-    {
-      "id": "2625490",
-      "name": "Fleetwood Town vs Everton",
-      "sport": "Soccer",
-      "league": "EFL Cup",
-      "league_id": "4570",
-      "season": "2026-2027",
-      "timestamp": "2026-12-17T20:00:00Z",
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "venue": "Highbury Stadium",
-      "country": "England",
-      "status": "FT",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "EFL Cup"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "EFL Cup"
-    },
     {
       "id": "2602031",
       "name": "Philadelphia 76ers vs Dallas Mavericks",
@@ -898,7 +18,7 @@
       "away": "Dallas Mavericks",
       "venue": "Xfinity Mobile Arena",
       "country": "United States",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -932,7 +52,7 @@
       "away": "Portland Trail Blazers",
       "venue": "Gainbridge Fieldhouse",
       "country": "United States",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -964,7 +84,7 @@
       "away": "Atlanta Hawks",
       "venue": "Ball Arena",
       "country": "United States",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -14134,6 +13254,38 @@
       "source": "FA Cup"
     },
     {
+      "id": "2506358",
+      "name": "Elche vs Getafe",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-08T20:00:00Z",
+      "home": "Elche",
+      "away": "Getafe",
+      "venue": "Estadio Martínez Valero",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Spanish La Liga"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "La Liga"
+    },
+    {
       "id": "2602196",
       "name": "Philadelphia 76ers vs Miami Heat",
       "sport": "Basketball",
@@ -14530,6 +13682,40 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "FA Cup"
+    },
+    {
+      "id": "2506349",
+      "name": "Atlético Madrid vs Racing de Santander",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-09T13:00:00Z",
+      "home": "Atlético Madrid",
+      "away": "Racing de Santander",
+      "venue": "Riyadh Air Metropolitano",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 15,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Spanish La Liga",
+        "Atlético Madrid · A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Major club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "La Liga"
     },
     {
       "id": "2482327",
@@ -15052,6 +14238,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "FA Cup"
+    },
+    {
+      "id": "2506356",
+      "name": "Deportivo de A Coruña vs Rayo Vallecano",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-09T15:15:00Z",
+      "home": "Deportivo de A Coruña",
+      "away": "Rayo Vallecano",
+      "venue": "Estadio Abanca-Riazor",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Spanish La Liga"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "La Liga"
     },
     {
       "id": "2624774",
@@ -15705,6 +14923,38 @@
       "source": "Bundesliga"
     },
     {
+      "id": "2506351",
+      "name": "Valencia vs Málaga",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-09T17:30:00Z",
+      "home": "Valencia",
+      "away": "Málaga",
+      "venue": "Estadio de Mestalla",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Spanish La Liga"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "La Liga"
+    },
+    {
       "id": "2646787",
       "name": "Aston Villa vs Bristol City",
       "sport": "Soccer",
@@ -15805,6 +15055,40 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Serie A"
+    },
+    {
+      "id": "2506354",
+      "name": "Real Madrid vs Levante",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-09T20:00:00Z",
+      "home": "Real Madrid",
+      "away": "Levante",
+      "venue": "Estadio Santiago Bernabéu",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 19,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Spanish La Liga",
+        "Real Madrid · A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Global marquee"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "La Liga"
     },
     {
       "id": "2646800",
@@ -16112,6 +15396,40 @@
       "source": "FA Cup"
     },
     {
+      "id": "2506355",
+      "name": "Deportivo Alavés vs Real Sociedad",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-10T13:00:00Z",
+      "home": "Deportivo Alavés",
+      "away": "Real Sociedad",
+      "venue": "Estadio de Mendizorroza",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 12,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Spanish La Liga",
+        "Real Sociedad · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "La Liga"
+    },
+    {
       "id": "2646805",
       "name": "Mansfield Town vs Tottenham Hotspur",
       "sport": "Soccer",
@@ -16404,184 +15722,13 @@
       "source": "FA Cup"
     },
     {
-      "id": "2506350",
-      "name": "Athletic Bilbao vs Villarreal",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Athletic Bilbao",
-      "away": "Villarreal",
-      "venue": "San Mamés Barria",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Athletic Club · B",
-        "Villarreal · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506357",
-      "name": "Osasuna vs Barcelona",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Osasuna",
-      "away": "Barcelona",
-      "venue": "Estadio El Sadar",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Barcelona · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506354",
-      "name": "Real Madrid vs Levante",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Real Madrid",
-      "away": "Levante",
-      "venue": "Estadio Santiago Bernabéu",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Real Madrid · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506349",
-      "name": "Atlético Madrid vs Racing de Santander",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Atlético Madrid",
-      "away": "Racing de Santander",
-      "venue": "Riyadh Air Metropolitano",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Atlético Madrid · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506355",
-      "name": "Deportivo Alavés vs Real Sociedad",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Deportivo Alavés",
-      "away": "Real Sociedad",
-      "venue": "Estadio de Mendizorroza",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Real Sociedad · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
       "id": "2506353",
       "name": "Espanyol vs Real Betis",
       "sport": "Soccer",
       "league": "Spanish La Liga",
       "league_id": "4335",
       "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
+      "timestamp": "2027-01-10T15:15:00Z",
       "home": "Espanyol",
       "away": "Real Betis",
       "venue": "RCDE Stadium",
@@ -16606,136 +15753,6 @@
       "hot_triggers": [],
       "drc_focus": false,
       "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506352",
-      "name": "Sevilla vs Celta Vigo",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Sevilla",
-      "away": "Celta Vigo",
-      "venue": "Estadio Ramón Sánchez Pizjuán",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Spanish La Liga",
-        "Sevilla · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506356",
-      "name": "Deportivo de A Coruña vs Rayo Vallecano",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Deportivo de A Coruña",
-      "away": "Rayo Vallecano",
-      "venue": "Estadio Abanca-Riazor",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Spanish La Liga"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506358",
-      "name": "Elche vs Getafe",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Elche",
-      "away": "Getafe",
-      "venue": "Estadio Martínez Valero",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Spanish La Liga"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "La Liga"
-    },
-    {
-      "id": "2506351",
-      "name": "Valencia vs Málaga",
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "league_id": "4335",
-      "season": "2026-2027",
-      "timestamp": "2027-01-10T16:00:00Z",
-      "home": "Valencia",
-      "away": "Málaga",
-      "venue": "Estadio de Mestalla",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Spanish La Liga"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
       "source": "La Liga"
     },
     {
@@ -16843,6 +15860,41 @@
       "source": "Serie A"
     },
     {
+      "id": "2506350",
+      "name": "Athletic Bilbao vs Villarreal",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-10T17:30:00Z",
+      "home": "Athletic Bilbao",
+      "away": "Villarreal",
+      "venue": "San Mamés Barria",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 19,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Spanish La Liga",
+        "Athletic Club · B",
+        "Villarreal · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "La Liga"
+    },
+    {
       "id": "2482324",
       "name": "Inter Milan vs Juventus",
       "sport": "Soccer",
@@ -16877,6 +15929,40 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Serie A"
+    },
+    {
+      "id": "2506357",
+      "name": "Osasuna vs Barcelona",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-10T20:00:00Z",
+      "home": "Osasuna",
+      "away": "Barcelona",
+      "venue": "Estadio El Sadar",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 19,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Spanish La Liga",
+        "Barcelona · A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Global marquee"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "La Liga"
     },
     {
       "id": "2602210",
@@ -17241,6 +16327,40 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Serie A"
+    },
+    {
+      "id": "2506352",
+      "name": "Sevilla vs Celta Vigo",
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "league_id": "4335",
+      "season": "2026-2027",
+      "timestamp": "2027-01-11T20:00:00Z",
+      "home": "Sevilla",
+      "away": "Celta Vigo",
+      "venue": "Estadio Ramón Sánchez Pizjuán",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 12,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Spanish La Liga",
+        "Sevilla · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "La Liga"
     },
     {
       "id": "2602220",
@@ -79472,6 +78592,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "EuroLeague Basketball"
+    },
+    {
+      "id": "2607653",
+      "name": "Chinese Grand Prix Qualifying",
+      "sport": "Motorsport",
+      "league": "Formula 1",
+      "league_id": "4370",
+      "season": "2027",
+      "timestamp": "2027-04-17T00:00:00Z",
+      "home": "",
+      "away": "",
+      "venue": "Shanghai International Circuit",
+      "country": "China",
+      "status": "",
+      "postponed": "no",
+      "participant_type": "Individual",
+      "competition_group": "Tour/Event",
+      "region": "Global",
+      "tier": 1,
+      "stage": "Qualifier",
+      "importance": 14,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Formula 1 race"
+      ],
+      "priority_tags": [
+        "Race"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Formula 1"
     }
   ],
   "source_stats": [
@@ -79573,11 +78725,12 @@
       "resolved_id": "4570",
       "resolved_name": "EFL Cup",
       "seasons_tried": [
-        "2026-2027"
+        "2026-2027",
+        "2025-2026"
       ],
-      "received": 88,
-      "upcoming": 1,
-      "status": "OK",
+      "received": 181,
+      "upcoming": 0,
+      "status": "NO UPCOMING",
       "error": ""
     },
     {
@@ -79588,11 +78741,12 @@
       "resolved_id": "4483",
       "resolved_name": "Copa del Rey",
       "seasons_tried": [
-        "2026-2027"
+        "2026-2027",
+        "2025-2026"
       ],
-      "received": 120,
-      "upcoming": 4,
-      "status": "OK",
+      "received": 258,
+      "upcoming": 0,
+      "status": "NO UPCOMING",
       "error": ""
     },
     {
@@ -79678,11 +78832,12 @@
       "resolved_id": "5071",
       "resolved_name": "UEFA Conference League",
       "seasons_tried": [
-        "2026-2027"
+        "2026-2027",
+        "2025-2026"
       ],
-      "received": 366,
-      "upcoming": 18,
-      "status": "OK",
+      "received": 775,
+      "upcoming": 0,
+      "status": "NO UPCOMING",
       "error": ""
     },
     {
@@ -79993,7 +79148,7 @@
         "2026-2027"
       ],
       "received": 379,
-      "upcoming": 210,
+      "upcoming": 206,
       "status": "OK",
       "error": ""
     },
@@ -80087,7 +79242,7 @@
         "2027"
       ],
       "received": 169,
-      "upcoming": 8,
+      "upcoming": 9,
       "status": "OK",
       "error": ""
     },
