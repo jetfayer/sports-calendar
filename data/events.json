@@ -1,79 +1,11 @@
 {
-  "updated_at": "2026-12-23T13:59:29.564974Z",
+  "updated_at": "2026-12-23T23:07:53.766941Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2616464",
-      "name": "New Soger vs TP Mazembe",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-23T13:00:00Z",
-      "home": "New Soger",
-      "away": "TP Mazembe",
-      "venue": "Stade Frédéric-Kibassa-Maliba",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 25,
-      "importance_level": "interesting",
-      "importance_reasons": [
-        "DR Congo Ligue 1",
-        "DRC club"
-      ],
-      "priority_tags": [
-        "Competition",
-        "DRC"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": true,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2565631",
-      "name": "Dubai Basketball vs Panathinaikos BC",
-      "sport": "Basketball",
-      "league": "EuroLeague Basketball",
-      "league_id": "4546",
-      "season": "2026-2027",
-      "timestamp": "2026-12-23T16:00:00Z",
-      "home": "Dubai Basketball",
-      "away": "Panathinaikos BC",
-      "venue": "Coca-Cola Arena",
-      "country": "United Arab Emirates",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Continental",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "EuroLeague Basketball",
-        "Panathinaikos Basketball · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "EuroLeague Basketball"
-    },
     {
       "id": "2565632",
       "name": "BC Žalgiris vs Valencia Basket",
@@ -86,7 +18,7 @@
       "away": "Valencia Basket",
       "venue": "Žalgiris Arena",
       "country": "Lithuania",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "Continental",
@@ -118,7 +50,7 @@
       "away": "Baskonia",
       "venue": "Belgrade Arena",
       "country": "Serbia",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "Continental",
@@ -150,7 +82,7 @@
       "away": "Anadolu Efes SK",
       "venue": "Aleksandar Nikolic Hall",
       "country": "Serbia",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "Continental",
@@ -182,7 +114,7 @@
       "away": "Paris Basketball",
       "venue": "Forum di Milano",
       "country": "Italy",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "Continental",
@@ -6411,6 +6343,40 @@
       "source": "Serie A"
     },
     {
+      "id": "2654323",
+      "name": "Rayo Majadahonda vs Atlético Madrid",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "league_id": "4483",
+      "season": "2026-2027",
+      "timestamp": "2027-01-05T20:00:00Z",
+      "home": "Rayo Majadahonda",
+      "away": "Atlético Madrid",
+      "venue": "Miniestadio Cerro del Espino",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 12,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Copa del Rey",
+        "Atlético Madrid · A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Major club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Copa del Rey"
+    },
+    {
       "id": "2494199",
       "name": "Sunderland vs Liverpool",
       "sport": "Soccer",
@@ -6851,6 +6817,40 @@
       "source": "Serie A"
     },
     {
+      "id": "2654325",
+      "name": "Antequera vs Real Sociedad",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "league_id": "4483",
+      "season": "2026-2027",
+      "timestamp": "2027-01-06T15:30:00Z",
+      "home": "Antequera",
+      "away": "Real Sociedad",
+      "venue": "Estadio El Maulí",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Copa del Rey",
+        "Real Sociedad · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Copa del Rey"
+    },
+    {
       "id": "2482314",
       "name": "Atalanta vs Como",
       "sport": "Soccer",
@@ -6883,6 +6883,40 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Serie A"
+    },
+    {
+      "id": "2654318",
+      "name": "Athletic Bilbao vs Deportivo de A Coruña",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "league_id": "4483",
+      "season": "2026-2027",
+      "timestamp": "2027-01-06T17:45:00Z",
+      "home": "Athletic Bilbao",
+      "away": "Deportivo de A Coruña",
+      "venue": "San Mamés Barria",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Copa del Rey",
+        "Athletic Club · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Copa del Rey"
     },
     {
       "id": "2494195",
@@ -7086,242 +7120,6 @@
       "hot_triggers": [],
       "drc_focus": false,
       "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2654322",
-      "name": "Sporting de Gijón vs Barcelona",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2027-01-06T20:00:00Z",
-      "home": "Sporting de Gijón",
-      "away": "Barcelona",
-      "venue": "Estadio El Molinón",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Barcelona · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2654323",
-      "name": "Rayo Majadahonda vs Atlético Madrid",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2027-01-06T20:00:00Z",
-      "home": "Rayo Majadahonda",
-      "away": "Atlético Madrid",
-      "venue": "Miniestadio Cerro del Espino",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Atlético Madrid · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2654325",
-      "name": "Antequera vs Real Sociedad",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2027-01-06T20:00:00Z",
-      "home": "Antequera",
-      "away": "Real Sociedad",
-      "venue": "Estadio El Maulí",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Real Sociedad · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2654318",
-      "name": "Athletic Bilbao vs Deportivo de A Coruña",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2027-01-06T20:00:00Z",
-      "home": "Athletic Bilbao",
-      "away": "Deportivo de A Coruña",
-      "venue": "San Mamés Barria",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Athletic Club · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2654324",
-      "name": "Castellón vs Real Betis",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2027-01-06T20:00:00Z",
-      "home": "Castellón",
-      "away": "Real Betis",
-      "venue": "Estadio Castalia",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Real Betis · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2654321",
-      "name": "Tenerife vs Sevilla",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2027-01-06T20:00:00Z",
-      "home": "Tenerife",
-      "away": "Sevilla",
-      "venue": "Estadio Heliodoro Rodríguez López",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 9,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Copa del Rey",
-        "Sevilla · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Copa del Rey"
-    },
-    {
-      "id": "2654319",
-      "name": "Valencia vs Deportivo Alavés",
-      "sport": "Soccer",
-      "league": "Copa del Rey",
-      "league_id": "4483",
-      "season": "2026-2027",
-      "timestamp": "2027-01-06T20:00:00Z",
-      "home": "Valencia",
-      "away": "Deportivo Alavés",
-      "venue": "Estadio de Mestalla",
-      "country": "Spain",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "Cup",
-      "region": "Europe",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 2,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Copa del Rey"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
       "source": "Copa del Rey"
     },
     {
@@ -7624,6 +7422,40 @@
       "source": "Serie A"
     },
     {
+      "id": "2654324",
+      "name": "Castellón vs Real Betis",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "league_id": "4483",
+      "season": "2026-2027",
+      "timestamp": "2027-01-07T18:00:00Z",
+      "home": "Castellón",
+      "away": "Real Betis",
+      "venue": "Estadio Castalia",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Copa del Rey",
+        "Real Betis · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Copa del Rey"
+    },
+    {
       "id": "2565648",
       "name": "BC Žalgiris vs Paris Basketball",
       "sport": "Basketball",
@@ -7654,6 +7486,40 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "EuroLeague Basketball"
+    },
+    {
+      "id": "2654321",
+      "name": "Tenerife vs Sevilla",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "league_id": "4483",
+      "season": "2026-2027",
+      "timestamp": "2027-01-07T19:00:00Z",
+      "home": "Tenerife",
+      "away": "Sevilla",
+      "venue": "Estadio Heliodoro Rodríguez López",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 9,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Copa del Rey",
+        "Sevilla · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Copa del Rey"
     },
     {
       "id": "2565650",
@@ -7823,6 +7689,72 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "English Premier League"
+    },
+    {
+      "id": "2654322",
+      "name": "Sporting de Gijón vs Barcelona",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "league_id": "4483",
+      "season": "2026-2027",
+      "timestamp": "2027-01-07T20:00:00Z",
+      "home": "Sporting de Gijón",
+      "away": "Barcelona",
+      "venue": "Estadio El Molinón",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 16,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Copa del Rey",
+        "Barcelona · A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Global marquee"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Copa del Rey"
+    },
+    {
+      "id": "2654319",
+      "name": "Valencia vs Deportivo Alavés",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "league_id": "4483",
+      "season": "2026-2027",
+      "timestamp": "2027-01-07T20:00:00Z",
+      "home": "Valencia",
+      "away": "Deportivo Alavés",
+      "venue": "Estadio de Mestalla",
+      "country": "Spain",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "Cup",
+      "region": "Europe",
+      "tier": 2,
+      "stage": "Regular",
+      "importance": 2,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Copa del Rey"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Copa del Rey"
     },
     {
       "id": "2602187",
@@ -76975,7 +76907,7 @@
         "2026-2027"
       ],
       "received": 385,
-      "upcoming": 204,
+      "upcoming": 203,
       "status": "OK",
       "error": ""
     },
@@ -77242,7 +77174,7 @@
         "2026-2027"
       ],
       "received": 379,
-      "upcoming": 195,
+      "upcoming": 194,
       "status": "OK",
       "error": ""
     },
@@ -77398,7 +77330,7 @@
         "full current"
       ],
       "received": 28,
-      "upcoming": 14,
+      "upcoming": 13,
       "status": "OK",
       "error": ""
     },
