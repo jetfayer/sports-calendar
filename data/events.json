@@ -1,71 +1,11 @@
 {
-  "updated_at": "2026-12-24T14:07:40.692659Z",
+  "updated_at": "2026-12-24T23:03:44.841239Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2646698",
-      "name": "Jake Paul vs Cédric Doumbé",
-      "sport": "Fighting",
-      "league": "Boxing",
-      "league_id": "4445",
-      "season": "2026",
-      "timestamp": "2026-12-24T13:00:00Z",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "country": "United Arab Emirates",
-      "status": "",
-      "postponed": "no",
-      "participant_type": "Individual",
-      "competition_group": "Tour/Event",
-      "region": "Global",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 0,
-      "importance_level": "normal",
-      "importance_reasons": [],
-      "priority_tags": [],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Boxing"
-    },
-    {
-      "id": "2618825",
-      "name": "FC Renaissance du Congo vs Les Aigles du Congo",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-24T14:00:00Z",
-      "home": "FC Renaissance du Congo",
-      "away": "Les Aigles du Congo",
-      "venue": "Stade des Martyrs",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
     {
       "id": "2602087",
       "name": "New York Knicks vs San Antonio Spurs",
@@ -76271,7 +76211,7 @@
         "2026-2027"
       ],
       "received": 385,
-      "upcoming": 203,
+      "upcoming": 202,
       "status": "OK",
       "error": ""
     },
@@ -76616,7 +76556,7 @@
         "2026"
       ],
       "received": 133,
-      "upcoming": 2,
+      "upcoming": 1,
       "status": "OK",
       "error": ""
     },
