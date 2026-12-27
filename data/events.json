@@ -1,143 +1,11 @@
 {
-  "updated_at": "2026-12-27T13:31:13.929488Z",
+  "updated_at": "2026-12-27T22:25:49.201920Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2616465",
-      "name": "Blessing Lualaba vs TP Mazembe",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-27T13:00:00Z",
-      "home": "Blessing Lualaba",
-      "away": "TP Mazembe",
-      "venue": "Stade Dominique Diur",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 25,
-      "importance_level": "interesting",
-      "importance_reasons": [
-        "DR Congo Ligue 1",
-        "DRC club"
-      ],
-      "priority_tags": [
-        "Competition",
-        "DRC"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": true,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2618758",
-      "name": "Etoile de Kivu vs Anges Verts",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-27T13:00:00Z",
-      "home": "Etoile de Kivu",
-      "away": "Anges Verts",
-      "venue": "Stade de la Concorde",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
-    {
-      "id": "2494169",
-      "name": "Coventry City vs Chelsea",
-      "sport": "Soccer",
-      "league": "English Premier League",
-      "league_id": "4328",
-      "season": "2026-2027",
-      "timestamp": "2026-12-27T14:00:00Z",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "venue": "The Coventry Building Society Arena",
-      "country": "England",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "English Premier League",
-        "Chelsea · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "English Premier League"
-    },
-    {
-      "id": "2618759",
-      "name": "New Jak vs Dauphins Noirs",
-      "sport": "Soccer",
-      "league": "DR Congo Ligue 1",
-      "league_id": "4955",
-      "season": "2026-2027",
-      "timestamp": "2026-12-27T14:00:00Z",
-      "home": "New Jak",
-      "away": "Dauphins Noirs",
-      "venue": "Stade Tata Raphaël",
-      "country": "DR Congo",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "DRC",
-      "tier": 2,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "DR Congo Ligue 1"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": true,
-      "has_top_participant": false,
-      "source": "DR Congo Ligue 1"
-    },
     {
       "id": "2494160",
       "name": "Manchester United vs Nottingham Forest",
@@ -150,7 +18,7 @@
       "away": "Nottingham Forest",
       "venue": "Old Trafford",
       "country": "England",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -186,7 +54,7 @@
       "away": "Arsenal",
       "venue": "Selhurst Park",
       "country": "England",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -76548,7 +76416,7 @@
         "2026-2027"
       ],
       "received": 380,
-      "upcoming": 163,
+      "upcoming": 162,
       "status": "OK",
       "error": ""
     },
@@ -76789,7 +76657,7 @@
         "2026-2027"
       ],
       "received": 385,
-      "upcoming": 201,
+      "upcoming": 198,
       "status": "OK",
       "error": ""
     },
@@ -77212,7 +77080,7 @@
         "full current"
       ],
       "received": 28,
-      "upcoming": 13,
+      "upcoming": 12,
       "status": "OK",
       "error": ""
     },
