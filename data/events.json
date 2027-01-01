@@ -1,283 +1,11 @@
 {
-  "updated_at": "2026-12-31T19:58:58.984100Z",
+  "updated_at": "2027-01-01T07:06:27.846849Z",
   "window_days": 120,
   "default_view_days": 30,
   "watch_threshold": 10,
   "interesting_threshold": 25,
   "hot_requires_trigger": true,
   "events": [
-    {
-      "id": "2602131",
-      "name": "Charlotte Hornets vs San Antonio Spurs",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-31T18:00:00Z",
-      "home": "Charlotte Hornets",
-      "away": "San Antonio Spurs",
-      "venue": "Spectrum Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 6,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "NBA"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "NBA"
-    },
-    {
-      "id": "2602133",
-      "name": "Cleveland Cavaliers vs Los Angeles Clippers",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-31T20:00:00Z",
-      "home": "Cleveland Cavaliers",
-      "away": "Los Angeles Clippers",
-      "venue": "Rocket Arena",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 23,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Cleveland Cavaliers · Basketball A",
-        "Los Angeles Clippers · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2602132",
-      "name": "Atlanta Hawks vs Milwaukee Bucks",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-31T20:00:00Z",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks",
-      "venue": "State Farm Arena",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Milwaukee Bucks · Basketball A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2602134",
-      "name": "Indiana Pacers vs Orlando Magic",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-31T20:00:00Z",
-      "home": "Indiana Pacers",
-      "away": "Orlando Magic",
-      "venue": "Gainbridge Fieldhouse",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 6,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "NBA"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "NBA"
-    },
-    {
-      "id": "2602135",
-      "name": "Minnesota Timberwolves vs Denver Nuggets",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-31T21:00:00Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Denver Nuggets",
-      "venue": "Target Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 23,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Minnesota Timberwolves · Basketball B",
-        "Denver Nuggets · Basketball A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball B",
-        "Basketball A"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2602136",
-      "name": "Sacramento Kings vs Brooklyn Nets",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2026-12-31T23:00:00Z",
-      "home": "Sacramento Kings",
-      "away": "Brooklyn Nets",
-      "venue": "Golden 1 Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 6,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "NBA"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "NBA"
-    },
-    {
-      "id": "2602138",
-      "name": "Oklahoma City Thunder vs Miami Heat",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2027-01-01T01:00:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Miami Heat",
-      "venue": "Paycom Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 23,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Oklahoma City Thunder · Basketball A",
-        "Miami Heat · Basketball B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A",
-        "Basketball B"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
-    {
-      "id": "2602137",
-      "name": "New Orleans Pelicans vs Los Angeles Lakers",
-      "sport": "Basketball",
-      "league": "NBA",
-      "league_id": "4387",
-      "season": "2026-2027",
-      "timestamp": "2027-01-01T01:00:00Z",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers",
-      "venue": "Smoothie King Center",
-      "country": "United States",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "North America",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 20,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "NBA",
-        "Los Angeles Lakers · Basketball A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Basketball A+"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "NBA"
-    },
     {
       "id": "2602139",
       "name": "Phoenix Suns vs New York Knicks",
@@ -290,7 +18,7 @@
       "away": "New York Knicks",
       "venue": "Mortgage Matchup Center",
       "country": "United States",
-      "status": "NS",
+      "status": "FT",
       "postponed": "no",
       "participant_type": "Club",
       "competition_group": "League",
@@ -10743,6 +10471,40 @@
       "source": "EuroLeague Basketball"
     },
     {
+      "id": "2482336",
+      "name": "Parma vs Inter Milan",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-15T17:30:00Z",
+      "home": "Parma",
+      "away": "Inter Milan",
+      "venue": "Stadio Ennio Tardini",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 19,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Inter Milan · A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Global marquee"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
+    },
+    {
       "id": "2565673",
       "name": "Olympiacos BC vs Paris Basketball",
       "sport": "Basketball",
@@ -10842,6 +10604,42 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "EuroLeague Basketball"
+    },
+    {
+      "id": "2482334",
+      "name": "Atalanta vs Roma",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-15T19:45:00Z",
+      "home": "Atalanta",
+      "away": "Roma",
+      "venue": "New Balance Arena",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 22,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Atalanta · B",
+        "Roma · A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club",
+        "Major club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
     },
     {
       "id": "2489599",
@@ -11241,6 +11039,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "English Premier League"
+    },
+    {
+      "id": "2482331",
+      "name": "Cagliari vs Como",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-16T14:00:00Z",
+      "home": "Cagliari",
+      "away": "Como",
+      "venue": "Unipol Domus",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Italian Serie A"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Serie A"
     },
     {
       "id": "2508875",
@@ -11939,6 +11769,42 @@
       "source": "Ligue 1"
     },
     {
+      "id": "2482328",
+      "name": "Lazio vs Bologna",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-16T17:00:00Z",
+      "home": "Lazio",
+      "away": "Bologna",
+      "venue": "Stadio Olimpico",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 16,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Lazio · B",
+        "Bologna · C"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club",
+        "Momentum club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
+    },
+    {
       "id": "2494208",
       "name": "Aston Villa vs Manchester United",
       "sport": "Soccer",
@@ -12107,6 +11973,42 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "CAF Champions League"
+    },
+    {
+      "id": "2482332",
+      "name": "Napoli vs Fiorentina",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-16T19:45:00Z",
+      "home": "Napoli",
+      "away": "Fiorentina",
+      "venue": "Stadio Diego Armando Maradona",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 22,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Napoli · A",
+        "Fiorentina · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Major club",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
     },
     {
       "id": "2489600",
@@ -12415,6 +12317,38 @@
       "source": "NBA"
     },
     {
+      "id": "2482337",
+      "name": "Lecce vs Udinese",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-17T11:30:00Z",
+      "home": "Lecce",
+      "away": "Udinese",
+      "venue": "Stadio Via del mare",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Italian Serie A"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Serie A"
+    },
+    {
       "id": "2494201",
       "name": "Bournemouth vs Ipswich Town",
       "sport": "Soccer",
@@ -12479,6 +12413,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "Ligue 1"
+    },
+    {
+      "id": "2482329",
+      "name": "Sassuolo vs Monza",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-17T14:00:00Z",
+      "home": "Sassuolo",
+      "away": "Monza",
+      "venue": "Mapei Stadium – Città del Tricolore",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Italian Serie A"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Serie A"
     },
     {
       "id": "2508873",
@@ -13081,155 +13047,13 @@
       "source": "Bundesliga"
     },
     {
-      "id": "2482334",
-      "name": "Atalanta vs Roma",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Atalanta",
-      "away": "Roma",
-      "venue": "New Balance Arena",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 22,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Atalanta · B",
-        "Roma · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482332",
-      "name": "Napoli vs Fiorentina",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Napoli",
-      "away": "Fiorentina",
-      "venue": "Stadio Diego Armando Maradona",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 22,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Napoli · A",
-        "Fiorentina · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482336",
-      "name": "Parma vs Inter Milan",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Parma",
-      "away": "Inter Milan",
-      "venue": "Stadio Ennio Tardini",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Inter Milan · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482328",
-      "name": "Lazio vs Bologna",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Lazio",
-      "away": "Bologna",
-      "venue": "Stadio Olimpico",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Lazio · B",
-        "Bologna · C"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club",
-        "Momentum club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
       "id": "2482330",
       "name": "AC Milan vs Torino",
       "sport": "Soccer",
       "league": "Italian Serie A",
       "league_id": "4332",
       "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
+      "timestamp": "2027-01-17T17:00:00Z",
       "home": "AC Milan",
       "away": "Torino",
       "venue": "Stadio Giuseppe Meazza",
@@ -13254,168 +13078,6 @@
       "hot_triggers": [],
       "drc_focus": false,
       "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482333",
-      "name": "Juventus vs Genoa",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Juventus",
-      "away": "Genoa",
-      "venue": "Allianz Stadium Turin",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Juventus · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482331",
-      "name": "Cagliari vs Como",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Cagliari",
-      "away": "Como",
-      "venue": "Unipol Domus",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Italian Serie A"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482337",
-      "name": "Lecce vs Udinese",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Lecce",
-      "away": "Udinese",
-      "venue": "Stadio Via del mare",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Italian Serie A"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482329",
-      "name": "Sassuolo vs Monza",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Sassuolo",
-      "away": "Monza",
-      "venue": "Mapei Stadium – Città del Tricolore",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Italian Serie A"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482335",
-      "name": "Venezia vs Frosinone",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-17T17:30:00Z",
-      "home": "Venezia",
-      "away": "Frosinone",
-      "venue": "Stadio Pierluigi Penzo",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Italian Serie A"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
       "source": "Serie A"
     },
     {
@@ -13481,6 +13143,40 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "CAF Champions League"
+    },
+    {
+      "id": "2482333",
+      "name": "Juventus vs Genoa",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-17T19:45:00Z",
+      "home": "Juventus",
+      "away": "Genoa",
+      "venue": "Allianz Stadium Turin",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 15,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Juventus · A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Major club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
     },
     {
       "id": "2489598",
@@ -13787,6 +13483,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "NBA"
+    },
+    {
+      "id": "2482335",
+      "name": "Venezia vs Frosinone",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-18T19:45:00Z",
+      "home": "Venezia",
+      "away": "Frosinone",
+      "venue": "Stadio Pierluigi Penzo",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Italian Serie A"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Serie A"
     },
     {
       "id": "2602272",
@@ -16822,6 +16550,42 @@
       "source": "Bundesliga"
     },
     {
+      "id": "2482341",
+      "name": "Bologna vs Atalanta",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-22T19:45:00Z",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "venue": "Stadio Renato Dall'Ara",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 16,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Bologna · C",
+        "Atalanta · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Momentum club",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
+    },
+    {
       "id": "2489611",
       "name": "Troyes vs Monaco",
       "sport": "Soccer",
@@ -17342,6 +17106,72 @@
       "drc_focus": true,
       "has_top_participant": false,
       "source": "DR Congo Ligue 1"
+    },
+    {
+      "id": "2482342",
+      "name": "Fiorentina vs Sassuolo",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-23T14:00:00Z",
+      "home": "Fiorentina",
+      "away": "Sassuolo",
+      "venue": "Stadio Artemio Franchi",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 12,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Fiorentina · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
+    },
+    {
+      "id": "2482345",
+      "name": "Lecce vs Torino",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-23T14:00:00Z",
+      "home": "Lecce",
+      "away": "Torino",
+      "venue": "Stadio Via del mare",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Italian Serie A"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Serie A"
     },
     {
       "id": "2616479",
@@ -17868,6 +17698,40 @@
       "source": "Ligue 1"
     },
     {
+      "id": "2482343",
+      "name": "Inter Milan vs Venezia",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-23T17:00:00Z",
+      "home": "Inter Milan",
+      "away": "Venezia",
+      "venue": "Stadio Giuseppe Meazza",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 19,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Inter Milan · A+"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Global marquee"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
+    },
+    {
       "id": "2494212",
       "name": "Arsenal vs Newcastle United",
       "sport": "Soccer",
@@ -18006,6 +17870,40 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Ligue 1"
+    },
+    {
+      "id": "2482340",
+      "name": "Roma vs Udinese",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-23T19:45:00Z",
+      "home": "Roma",
+      "away": "Udinese",
+      "venue": "Stadio Olimpico",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 15,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Roma · A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Major club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
     },
     {
       "id": "2489609",
@@ -18378,6 +18276,38 @@
       "source": "DR Congo Ligue 1"
     },
     {
+      "id": "2482338",
+      "name": "Genoa vs Parma",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-24T11:30:00Z",
+      "home": "Genoa",
+      "away": "Parma",
+      "venue": "Stadio Luigi Ferraris",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 5,
+      "importance_level": "normal",
+      "importance_reasons": [
+        "Italian Serie A"
+      ],
+      "priority_tags": [
+        "Competition"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Serie A"
+    },
+    {
       "id": "2616482",
       "name": "Anges Verts vs Etoile de Kivu",
       "sport": "Soccer",
@@ -18574,6 +18504,40 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "English Premier League"
+    },
+    {
+      "id": "2482346",
+      "name": "Como vs Napoli",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-24T14:00:00Z",
+      "home": "Como",
+      "away": "Napoli",
+      "venue": "Stadio Giuseppe Sinigaglia",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 15,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Napoli · A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Major club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
     },
     {
       "id": "2494218",
@@ -19215,117 +19179,13 @@
       "source": "Bundesliga"
     },
     {
-      "id": "2482343",
-      "name": "Inter Milan vs Venezia",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Inter Milan",
-      "away": "Venezia",
-      "venue": "Stadio Giuseppe Meazza",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 19,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Inter Milan · A+"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Global marquee"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482341",
-      "name": "Bologna vs Atalanta",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Bologna",
-      "away": "Atalanta",
-      "venue": "Stadio Renato Dall'Ara",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 16,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Bologna · C",
-        "Atalanta · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Momentum club",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482346",
-      "name": "Como vs Napoli",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Como",
-      "away": "Napoli",
-      "venue": "Stadio Giuseppe Sinigaglia",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Napoli · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
       "id": "2482344",
       "name": "Frosinone vs AC Milan",
       "sport": "Soccer",
       "league": "Italian Serie A",
       "league_id": "4332",
       "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
+      "timestamp": "2027-01-24T17:00:00Z",
       "home": "Frosinone",
       "away": "AC Milan",
       "venue": "Stadio Benito Stirpe",
@@ -19350,206 +19210,6 @@
       "hot_triggers": [],
       "drc_focus": false,
       "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482339",
-      "name": "Juventus vs Cagliari",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Juventus",
-      "away": "Cagliari",
-      "venue": "Allianz Stadium Turin",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Juventus · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482340",
-      "name": "Roma vs Udinese",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Roma",
-      "away": "Udinese",
-      "venue": "Stadio Olimpico",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 15,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Roma · A"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Major club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482342",
-      "name": "Fiorentina vs Sassuolo",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Fiorentina",
-      "away": "Sassuolo",
-      "venue": "Stadio Artemio Franchi",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Fiorentina · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482347",
-      "name": "Monza vs Lazio",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Monza",
-      "away": "Lazio",
-      "venue": "U-Power Stadium",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 12,
-      "importance_level": "watch",
-      "importance_reasons": [
-        "Italian Serie A",
-        "Lazio · B"
-      ],
-      "priority_tags": [
-        "Competition",
-        "Strong club"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": true,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482338",
-      "name": "Genoa vs Parma",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Genoa",
-      "away": "Parma",
-      "venue": "Stadio Luigi Ferraris",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Italian Serie A"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
-      "source": "Serie A"
-    },
-    {
-      "id": "2482345",
-      "name": "Lecce vs Torino",
-      "sport": "Soccer",
-      "league": "Italian Serie A",
-      "league_id": "4332",
-      "season": "2026-2027",
-      "timestamp": "2027-01-24T17:30:00Z",
-      "home": "Lecce",
-      "away": "Torino",
-      "venue": "Stadio Via del mare",
-      "country": "Italy",
-      "status": "NS",
-      "postponed": "no",
-      "participant_type": "Club",
-      "competition_group": "League",
-      "region": "Europe",
-      "tier": 1,
-      "stage": "Regular",
-      "importance": 5,
-      "importance_level": "normal",
-      "importance_reasons": [
-        "Italian Serie A"
-      ],
-      "priority_tags": [
-        "Competition"
-      ],
-      "hot_triggers": [],
-      "drc_focus": false,
-      "has_top_participant": false,
       "source": "Serie A"
     },
     {
@@ -19619,6 +19279,40 @@
       "drc_focus": false,
       "has_top_participant": true,
       "source": "Ligue 1"
+    },
+    {
+      "id": "2482339",
+      "name": "Juventus vs Cagliari",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-24T19:45:00Z",
+      "home": "Juventus",
+      "away": "Cagliari",
+      "venue": "Allianz Stadium Turin",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 15,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Juventus · A"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Major club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
     },
     {
       "id": "2602315",
@@ -19891,6 +19585,40 @@
       "drc_focus": true,
       "has_top_participant": false,
       "source": "DR Congo Ligue 1"
+    },
+    {
+      "id": "2482347",
+      "name": "Monza vs Lazio",
+      "sport": "Soccer",
+      "league": "Italian Serie A",
+      "league_id": "4332",
+      "season": "2026-2027",
+      "timestamp": "2027-01-25T19:45:00Z",
+      "home": "Monza",
+      "away": "Lazio",
+      "venue": "U-Power Stadium",
+      "country": "Italy",
+      "status": "NS",
+      "postponed": "no",
+      "participant_type": "Club",
+      "competition_group": "League",
+      "region": "Europe",
+      "tier": 1,
+      "stage": "Regular",
+      "importance": 12,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Italian Serie A",
+        "Lazio · B"
+      ],
+      "priority_tags": [
+        "Competition",
+        "Strong club"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": true,
+      "source": "Serie A"
     },
     {
       "id": "2494217",
@@ -74946,6 +74674,38 @@
       "drc_focus": false,
       "has_top_participant": false,
       "source": "Serie A"
+    },
+    {
+      "id": "2607663",
+      "name": "Miami Grand Prix Qualifying",
+      "sport": "Motorsport",
+      "league": "Formula 1",
+      "league_id": "4370",
+      "season": "2027",
+      "timestamp": "2027-05-01T00:00:00Z",
+      "home": "",
+      "away": "",
+      "venue": "Miami International Autodrome",
+      "country": "United States",
+      "status": "",
+      "postponed": "no",
+      "participant_type": "Individual",
+      "competition_group": "Tour/Event",
+      "region": "Global",
+      "tier": 1,
+      "stage": "Qualifier",
+      "importance": 14,
+      "importance_level": "watch",
+      "importance_reasons": [
+        "Formula 1 race"
+      ],
+      "priority_tags": [
+        "Race"
+      ],
+      "hot_triggers": [],
+      "drc_focus": false,
+      "has_top_participant": false,
+      "source": "Formula 1"
     }
   ],
   "source_stats": [
@@ -75259,8 +75019,8 @@
       "resolved_id": "4429",
       "resolved_name": "FIFA World Cup",
       "seasons_tried": [
-        "2026",
-        "2025-2026"
+        "2025-2026",
+        "2026"
       ],
       "received": 104,
       "upcoming": 0,
@@ -75276,9 +75036,9 @@
       "resolved_name": "World Cup Qualifying CAF",
       "seasons_tried": [
         "2026",
-        "2022"
+        "2021-2022"
       ],
-      "received": 428,
+      "received": 273,
       "upcoming": 0,
       "status": "NO UPCOMING",
       "error": ""
@@ -75292,9 +75052,9 @@
       "resolved_name": "World Cup Qualifying UEFA",
       "seasons_tried": [
         "2026",
-        "2022"
+        "2021-2022"
       ],
-      "received": 463,
+      "received": 204,
       "upcoming": 0,
       "status": "NO UPCOMING",
       "error": ""
@@ -75404,9 +75164,9 @@
       "resolved_name": "AFC Asian Cup",
       "seasons_tried": [
         "2024",
-        "2023"
+        "2022-2023"
       ],
-      "received": 129,
+      "received": 118,
       "upcoming": 0,
       "status": "NO UPCOMING",
       "error": ""
@@ -75419,8 +75179,8 @@
       "resolved_id": "4502",
       "resolved_name": "UEFA European Championships",
       "seasons_tried": [
-        "2024",
-        "2023-2024"
+        "2023-2024",
+        "2024"
       ],
       "received": 199,
       "upcoming": 0,
@@ -75453,7 +75213,7 @@
         "2026-2027"
       ],
       "received": 1290,
-      "upcoming": 734,
+      "upcoming": 726,
       "status": "OK",
       "error": ""
     },
@@ -75527,10 +75287,9 @@
       "resolved_id": "4443",
       "resolved_name": "UFC",
       "seasons_tried": [
-        "2026",
         "2027"
       ],
-      "received": 64,
+      "received": 6,
       "upcoming": 6,
       "status": "OK",
       "error": ""
@@ -75543,10 +75302,9 @@
       "resolved_id": "4445",
       "resolved_name": "Boxing",
       "seasons_tried": [
-        "2026",
         "2027"
       ],
-      "received": 160,
+      "received": 15,
       "upcoming": 15,
       "status": "OK",
       "error": ""
@@ -75559,11 +75317,10 @@
       "resolved_id": "4370",
       "resolved_name": "Formula 1",
       "seasons_tried": [
-        "2026",
         "2027"
       ],
-      "received": 241,
-      "upcoming": 16,
+      "received": 120,
+      "upcoming": 17,
       "status": "OK",
       "error": ""
     },
